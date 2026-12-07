@@ -70,6 +70,11 @@ blockquote{border-left:3px solid var(--orange);background:var(--blue-tint);borde
 .step-num{counter-increment:step;flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--orange);color:var(--white);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
 .step-num::before{content:counter(step)}
 .step-text{font-size:15px;color:#2a2a2a;line-height:1.6}
+.related{background:var(--blue-tint);border-radius:10px;padding:1.25rem 1.5rem;margin:2.25rem 0;font-size:14px;color:var(--blue-d)}
+.related p{color:var(--blue-d);margin-bottom:.4rem;font-size:14px}
+.related p:last-child{margin-bottom:0}
+.related a{color:var(--blue-d);text-decoration:underline}
+.related a:hover{color:var(--orange-d)}
 .cta-box{background:var(--blue);border-radius:14px;padding:2rem;text-align:center;margin-top:2.5rem}
 .cta-box p{color:rgba(255,255,255,0.75);font-size:14px;margin-bottom:1.1rem}
 .cta-box .btn-cta{background:var(--orange);color:var(--white);padding:12px 24px;border-radius:10px;font-size:15px;font-weight:700;display:inline-block}
@@ -195,6 +200,11 @@ footer{background:#12172a;padding:3rem 2rem}
     <p>See exactly what a real QA pass catches — free to try, no card required.</p>
     <a href="https://app.sendcleared.com/signup" class="btn-cta">Start free →</a>
     <p class="cta-note">No credit card required</p>
+  </div>
+
+  <div class="related">
+    <p><strong>Related reading</strong></p>
+    <p><a href="/blog/email-qa-checklist.html">The Email QA Checklist for Agencies and Freelancers</a> · <a href="/blog/client-signoff-email-campaigns.html">How to Get Client Sign-Off on Email Campaigns</a> · <a href="/blog/email-approval-audit-trail.html">The Audit Trail Your Client Is Quietly Expecting</a></p>
   </div>
 </article>
 
