@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>How to Send a Test Email to a Client for Approval | SendCleared</title>
-<meta name="description" content="Sending a raw test email to a client breaks merge tags and gets vague feedback. Here's a better way to get a clean, provable review and sign-off.">
+<title>How to Send a Test Email to a Client for Approval (2026)</title>
+<meta name="description" content="Raw test sends break merge tags and get vague feedback. Here's a cleaner way to send a test email your client can review and approve, with a record.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "How to Send a Test Email Your Client Can Actually Review",
-  "description": "Sending a raw test email to a client breaks merge tags and gets vague feedback. Here's a better way to get a clean, provable review and sign-off.",
+  "description": "Raw test sends break merge tags and get vague feedback. Here's a cleaner way to send a test email your client can review and approve, with a record.",
   "datePublished": "2026-10-13",
   "author": { "@type": "Organization", "name": "SendCleared" },
   "publisher": { "@type": "Organization", "name": "Engaging Enterprises Ltd" }
@@ -29,6 +29,54 @@
     { "@type": "HowToStep", "name": "Tell them exactly what to check", "text": "State what you need from them and what's already settled, plus a deadline." },
     { "@type": "HowToStep", "name": "Collect feedback in one place and re-version", "text": "Make requested changes, then send a new link for the new version." },
     { "@type": "HowToStep", "name": "Get an explicit, recorded approval", "text": "Use a specific action that clearly means yes, with a name and a timestamp attached." }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I send a test email to a client without breaking merge tags?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Don't forward the raw ESP test. Send a test to yourself with realistic data, confirm merge tags and fallbacks resolve, then share a single review link to that exact version instead of the test email. The client sees what subscribers will see, and feedback and approval stay in one place."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I just send my client the ESP's test email?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can, and plenty of people do. The trade-offs are the ones above: placeholder data, vague feedback, and no record of what was approved."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does my client need an account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. They open the link, review, and approve."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if the client wants changes after approving?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Treat it as a new version. Make the change, generate a new link, and get a fresh approval. The earlier approval stays on record for the version it covered."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What about the ESP's built-in preview link or shareable preview?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Some ESPs offer one, and it can work for a quick look. It typically doesn't give you a structured approval or a record of who approved which version."
+      }
+    }
   ]
 }
 </script>
@@ -134,6 +182,10 @@ footer{background:#12172a;padding:3rem 2rem}
   .footer-inner > div:last-child{align-items:flex-start !important;width:100%}
   .footer-links{justify-content:flex-start !important;gap:1rem 1.5rem}
 }
+.quick-answer{background:var(--blue-tint);border-left:3px solid var(--orange);border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.5rem 0 2rem}
+.quick-answer + .quick-answer{margin-top:-1rem}
+article .quick-answer h2{font-size:1.05rem;margin:0 0 .4rem;color:var(--blue)}
+article .quick-answer p{font-size:15px;margin:0;color:var(--blue-d);line-height:1.65}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DM2FNKGX61"></script>
@@ -202,6 +254,11 @@ footer{background:#12172a;padding:3rem 2rem}
 
   <p>Sending a standard ESP test email to a client is the default workflow for most freelancers and agencies, and it's quietly one of the weakest steps in the whole process. This guide covers why it goes wrong, what a reviewable test email actually needs, and a step-by-step way to get a clear yes from your client without the back-and-forth.</p>
 
+  <div class="quick-answer">
+    <h2>How do I send a test email to a client without breaking merge tags?</h2>
+    <p>Don't forward the raw ESP test. Send a test to yourself with realistic data, confirm merge tags and fallbacks resolve, then share a single review link to that exact version instead of the test email. The client sees what subscribers will see, and feedback and approval stay in one place.</p>
+  </div>
+
   <h2>Why a standard test email is the wrong thing to send a client</h2>
   <p>A test email is designed for <em>you</em>, the person building the campaign. It isn't designed for someone who has to review and approve it. That mismatch causes most of the problems:</p>
 
@@ -267,7 +324,7 @@ footer{background:#12172a;padding:3rem 2rem}
   </blockquote>
 
   <h2>Doing this with SendCleared</h2>
-  <p>SendCleared is built around exactly this workflow, and it works with any ESP that can send a test email.</p>
+  <p>SendCleared is built around exactly this workflow, and it works with any ESP that can send a test email. For the wider process, see our <a href="/blog/client-signoff-email-campaigns.html">full client sign-off workflow</a>, and for how the options compare, <a href="/compare/best-client-approval-tool-email-marketers.html">tools for client approval</a>.</p>
 
   <ul class="step-list">
     <li>

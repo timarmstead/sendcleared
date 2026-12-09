@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>How to Get Client Sign-Off on Email Campaigns | SendCleared</title>
-<meta name="description" content="A practical client approval workflow for email campaigns: clear roles, one review link, version control and a record of who approved what. With a template.">
+<title>Client Sign-Off on Email Campaigns: A Step-by-Step Workflow</title>
+<meta name="description" content="A practical client approval workflow for email campaigns: one named approver, one review link, version control and a record. Includes a free template.">
 <link rel="canonical" href="https://www.sendcleared.com/blog/client-signoff-email-campaigns.html">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/favicon.png">
 <meta property="og:type" content="article">
 <meta property="og:title" content="How to Get Client Sign-Off on Email Campaigns | SendCleared">
-<meta property="og:description" content="A practical client approval workflow for email campaigns: clear roles, one review link, version control and a record of who approved what. With a template.">
+<meta property="og:description" content="A practical client approval workflow for email campaigns: one named approver, one review link, version control and a record. Includes a free template.">
 <meta property="og:url" content="https://www.sendcleared.com/blog/client-signoff-email-campaigns.html">
 <meta property="og:image" content="https://www.sendcleared.com/images/client-signoff-approval-workflow.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,7 +19,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "How to Get Client Sign-Off on Email Campaigns (Without the Slack Chaos)",
-  "description": "A practical client approval workflow for email campaigns: clear roles, one review link, version control and a record of who approved what. With a template.",
+  "description": "A practical client approval workflow for email campaigns: one named approver, one review link, version control and a record. Includes a free template.",
   "datePublished": "2026-10-20",
   "image": "https://www.sendcleared.com/images/client-signoff-approval-workflow.webp",
   "mainEntityOfPage": "https://www.sendcleared.com/blog/client-signoff-email-campaigns.html",
@@ -76,6 +76,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No, but without it you're keeping versions, feedback and records together manually. Software helps most when you manage several clients or campaigns at once."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do agencies get client approval on email campaigns?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Agencies get approval by agreeing a named approver at onboarding, freezing the version after QA, sending one review link, and recording who approved which version and when. Any change after approval means a new version and a fresh sign-off. The client reviews and approves in one place, not across email and Slack threads."
       }
     }
   ]
@@ -194,6 +202,10 @@ figure.visual figcaption{font-size:13px;color:var(--muted);margin-top:.6rem;text
 .hero-image{background:none;height:auto;display:block;margin-bottom:2rem}
 .hero-image img{width:100%;height:auto;display:block;border-radius:14px}
 @media (max-width:700px){.parts{grid-template-columns:minmax(0,1fr)}.parts li:last-child{grid-column:auto}}
+.quick-answer{background:var(--blue-tint);border-left:3px solid var(--orange);border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.5rem 0 2rem}
+.quick-answer + .quick-answer{margin-top:-1rem}
+article .quick-answer h2{font-size:1.05rem;margin:0 0 .4rem;color:var(--blue)}
+article .quick-answer p{font-size:15px;margin:0;color:var(--blue-d);line-height:1.65}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DM2FNKGX61"></script>
@@ -258,6 +270,11 @@ figure.visual figcaption{font-size:13px;color:var(--muted);margin-top:.6rem;text
 
   <p>This guide covers how to set up a client approval workflow for email campaigns that's quick for the client, clear for your team, and leaves a record you can point to later.</p>
 
+  <div class="quick-answer">
+    <h2>How do agencies get client approval on email campaigns?</h2>
+    <p>Agencies get approval by agreeing a named approver at onboarding, freezing the version after QA, sending one review link, and recording who approved which version and when. Any change after approval means a new version and a fresh sign-off. The client reviews and approves in one place, not across email and Slack threads.</p>
+  </div>
+
   <h2>Why informal approval breaks down</h2>
   <p>The problems are consistent across agencies of every size.</p>
 
@@ -293,7 +310,7 @@ figure.visual figcaption{font-size:13px;color:var(--muted);margin-top:.6rem;text
     </li>
     <li>
       <span class="step-num"></span>
-      <span class="step-text"><strong>Run your own QA first.</strong> Check links, merge tags, alt text, personalisation fallbacks, the unsubscribe link and the footer before anything reaches the client. Our <a href="/blog/email-qa-checklist.html">Email QA Checklist</a> covers what to check. A client who finds a typo you should have caught starts doubting everything else.</span>
+      <span class="step-text"><strong>Run your own QA first.</strong> Check links, merge tags, alt text, personalisation fallbacks, the unsubscribe link and the footer before anything reaches the client. Our <a href="/blog/email-qa-checklist.html">Email QA Checklist</a> covers what to check, and our <a href="/blog/email-deliverability-checklist.html">deliverability checklist</a> covers the sending side. A client who finds a typo you should have caught starts doubting everything else.</span>
     </li>
     <li>
       <span class="step-num"></span>
@@ -317,7 +334,7 @@ figure.visual figcaption{font-size:13px;color:var(--muted);margin-top:.6rem;text
     </li>
     <li>
       <span class="step-num"></span>
-      <span class="step-text"><strong>Keep the record and hand off to the send.</strong> File the approval with the campaign. When scheduling, check that the approved version is the one you're scheduling. For what a good record contains and when you'll need it, see <a href="/blog/email-approval-audit-trail.html">The Audit Trail Your Client Is Quietly Expecting</a>.</span>
+      <span class="step-text"><strong>Keep the record and hand off to the send.</strong> File the approval with the campaign. When scheduling, check that the approved version is the one you're scheduling. For what a good record contains and when you'll need it, see <a href="/blog/email-approval-audit-trail.html">approval audit trail</a>.</span>
     </li>
   </ul>
 

@@ -5,6 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Email QA Checklist for Agencies &amp; Freelancers (2026) | SendCleared</title>
 <meta name="description" content="A complete pre-send email QA checklist for agencies and freelancers — merge tags, broken links, spam triggers, and deliverability, all in one place.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What should I check before sending a client email?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check that merge tags resolve with fallbacks, every link works and carries UTM parameters, the unsubscribe link and physical address are present, images have alt text, and spam-trigger language is avoided. Then send tests to a couple of real inboxes, check mobile, and have someone else review the final version."
+      }
+    }
+  ]
+}
+</script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -103,6 +119,10 @@ footer{background:#12172a;padding:3rem 2rem}
   .footer-inner > div:last-child{align-items:flex-start !important;width:100%}
   .footer-links{justify-content:flex-start !important;gap:1rem 1.5rem}
 }
+.quick-answer{background:var(--blue-tint);border-left:3px solid var(--orange);border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.5rem 0 2rem}
+.quick-answer + .quick-answer{margin-top:-1rem}
+article .quick-answer h2{font-size:1.05rem;margin:0 0 .4rem;color:var(--blue)}
+article .quick-answer p{font-size:15px;margin:0;color:var(--blue-d);line-height:1.65}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DM2FNKGX61"></script>
@@ -168,6 +188,11 @@ footer{background:#12172a;padding:3rem 2rem}
 
   <p>This is that checklist. Run through it before every client send — or better, automate it, which we'll get to at the end.</p>
 
+  <div class="quick-answer">
+    <h2>What should I check before sending a client email?</h2>
+    <p>Check that merge tags resolve with fallbacks, every link works and carries UTM parameters, the unsubscribe link and physical address are present, images have alt text, and spam-trigger language is avoided. Then send tests to a couple of real inboxes, check mobile, and have someone else review the final version.</p>
+  </div>
+
   <h2>Before you build: campaign details</h2>
   <p>Get these right before you even open the email builder. They're easy to fix here and expensive to fix after a client's already seen a broken version.</p>
 
@@ -199,7 +224,7 @@ footer{background:#12172a;padding:3rem 2rem}
   </ul>
 
   <h2>Deliverability and compliance</h2>
-  <p>These checks don't affect how the email looks — they affect whether it arrives at all.</p>
+  <p>These checks don't affect how the email looks — they affect whether it arrives at all. For the full version, see our <a href="/blog/email-deliverability-checklist.html">deliverability checklist</a>.</p>
 
   <ul class="bullet-list">
     <li><span><strong>Physical mailing address</strong> is in the footer (required under CAN-SPAM and similar regulations)</span></li>
@@ -251,7 +276,7 @@ footer{background:#12172a;padding:3rem 2rem}
 
   <div class="related">
     <p><strong>Related reading</strong></p>
-    <p><a href="/blog/send-test-email-client-review.html">How to Send a Test Email Your Client Can Actually Review</a> · <a href="/blog/client-signoff-email-campaigns.html">How to Get Client Sign-Off on Email Campaigns</a> · <a href="/blog/email-approval-audit-trail.html">The Audit Trail Your Client Is Quietly Expecting</a> · <a href="/blog/5-email-mistakes-even-experienced-marketers-miss.html">5 Email Mistakes Even Experienced Marketers Miss</a></p>
+    <p><a href="/blog/send-test-email-client-review.html">How to Send a Test Email Your Client Can Actually Review</a> · <a href="/blog/client-signoff-email-campaigns.html">How to Get Client Sign-Off on Email Campaigns</a> · <a href="/blog/email-approval-audit-trail.html">The Audit Trail Your Client Is Quietly Expecting</a> · <a href="/blog/5-email-mistakes-even-experienced-marketers-miss.html">5 Email Mistakes Even Experienced Marketers Miss</a> · <a href="/blog/email-deliverability-checklist.html">Email Deliverability Checklist</a></p>
   </div>
 </article>
 
