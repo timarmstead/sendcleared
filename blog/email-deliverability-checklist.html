@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Email Deliverability Checklist: Pre-Send Checks and Fixes | SendCleared</title>
-<meta name="description" content="A practical email deliverability checklist for agencies and freelancers: the content checks you control before sending, the authentication basics, and what to do when emails start landing in spam.">
+<title>Email Deliverability Checklist for Agencies (Pre-Send + Fixes)</title>
+<meta name="description" content="The content checks you control before every send, the authentication basics, and what to do when emails start landing in spam.">
 <link rel="canonical" href="https://www.sendcleared.com/blog/email-deliverability-checklist.html">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/favicon.png">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Email Deliverability Checklist: Pre-Send Checks and Fixes | SendCleared">
-<meta property="og:description" content="A practical email deliverability checklist for agencies and freelancers: the content checks you control before sending, the authentication basics, and what to do when emails start landing in spam.">
+<meta property="og:title" content="Email Deliverability Checklist for Agencies (Pre-Send + Fixes)">
+<meta property="og:description" content="The content checks you control before every send, the authentication basics, and what to do when emails start landing in spam.">
 <meta property="og:url" content="https://www.sendcleared.com/blog/email-deliverability-checklist.html">
 <meta property="og:image" content="https://www.sendcleared.com/images/email-deliverability-checklist.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,7 +19,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Email Deliverability Checklist: What to Check Before You Send (and What to Do When Emails Hit Spam)",
-  "description": "A practical email deliverability checklist for agencies and freelancers: the content checks you control before sending, the authentication basics, and what to do when emails start landing in spam.",
+  "description": "The content checks you control before every send, the authentication basics, and what to do when emails start landing in spam.",
   "datePublished": "2026-11-09",
   "image": "https://www.sendcleared.com/images/email-deliverability-checklist.webp",
   "mainEntityOfPage": "https://www.sendcleared.com/blog/email-deliverability-checklist.html",
@@ -76,6 +76,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No tool can. Inbox placement depends on your reputation and recipient behaviour, which can't be tested from a draft. A pre-send check removes avoidable content mistakes. It can't tell you how mailbox providers will treat your domain."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I check an email won't go to spam before sending?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Run a pre-send check on the parts you control: subject line, links, alt text, merge tags, spam-trigger language and unsubscribe details. Confirm SPF, DKIM and DMARC are set up for your sending domain. No tool can guarantee inbox placement, because that depends on your reputation and recipients' behaviour."
       }
     }
   ]
@@ -199,6 +207,10 @@ figure.visual figcaption{font-size:13px;color:var(--muted);margin-top:.6rem;text
 .checklist li::before{content:"";position:absolute;left:0;top:.5rem;width:16px;height:16px;border:1.5px solid var(--blue);border-radius:4px;background:#fff}
 .cl-group{background:#fff;border:1px solid rgba(0,0,0,.09);border-radius:12px;padding:1rem 1.4rem .6rem;margin:1.1rem 0}
 .cl-group h3{margin:.2rem 0 .3rem}
+.quick-answer{background:var(--blue-tint);border-left:3px solid var(--orange);border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.5rem 0 2rem}
+.quick-answer + .quick-answer{margin-top:-1rem}
+article .quick-answer h2{font-size:1.05rem;margin:0 0 .4rem;color:var(--blue)}
+article .quick-answer p{font-size:15px;margin:0;color:var(--blue-d);line-height:1.65}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DM2FNKGX61"></script>
@@ -260,6 +272,11 @@ figure.visual figcaption{font-size:13px;color:var(--muted);margin-top:.6rem;text
   <p>When a client's email lands in spam, nobody asks whether it was a sender-reputation issue or a content issue. They ask what you did wrong.</p>
 
   <p>Deliverability can feel like a black box, but a good part of it isn't. Some of it you control before every send, and some of it you set up once and monitor. This guide separates the two, gives you a checklist for each, and covers what to do when things go wrong.</p>
+
+  <div class="quick-answer">
+    <h2>How do I check an email won't go to spam before sending?</h2>
+    <p>Run a pre-send check on the parts you control: subject line, links, alt text, merge tags, spam-trigger language and unsubscribe details. Confirm SPF, DKIM and DMARC are set up for your sending domain. No tool can guarantee inbox placement, because that depends on your reputation and recipients' behaviour.</p>
+  </div>
 
   <h2>What "deliverability" actually covers</h2>
   <p>Deliverability is whether your email reaches the inbox, rather than the spam folder or being rejected outright. It depends on three things:</p>
@@ -325,7 +342,7 @@ figure.visual figcaption{font-size:13px;color:var(--muted);margin-top:.6rem;text
     <li><span>A clear sender name and a From address that recipients recognise.</span></li>
   </ul>
 
-  <p>For the full list of content checks, see our <a href="/blog/email-qa-checklist.html">Email QA Checklist for Agencies and Freelancers</a>.</p>
+  <p>For the full list of content checks, see our <a href="/blog/email-qa-checklist.html">email QA checklist</a>, and <a href="/blog/5-email-mistakes-even-experienced-marketers-miss.html">5 email mistakes even experienced marketers miss</a> for the errors that most often slip through.</p>
 
   <h2>Part 2: Set up once, then monitor</h2>
   <p>These don't change campaign to campaign, but they matter more than any content tweak.</p>
