@@ -354,7 +354,7 @@ article .quick-answer p{font-size:15px;margin:0;color:var(--blue-d);line-height:
     <li><span><strong>DMARC</strong> tells receivers what to do when SPF or DKIM fail, and gives you reporting.</span></li>
   </ul>
 
-  <p>Authentication should align with the domain shown in your From address. Most ESPs walk you through the DNS records. After adding them, confirm they work with a DNS checker such as <a href="https://mxtoolbox.com/" rel="noopener" target="_blank">MXToolbox</a> and by sending a test and checking the message headers.</p>
+  <p>Authentication should align with the domain shown in your From address. Most ESPs walk you through the DNS records. After adding them, confirm they work with a DNS checker such as <a href="https://mxtoolbox.com/" rel="noopener" target="_blank">MXToolbox</a> and by sending a test and checking the message headers. For a plain-English walkthrough of each record, and what to do if a domain is blocklisted, read <a href="/blog/spf-dkim-dmarc-spamhaus-explainer.html">SPF, DKIM, DMARC and Spamhaus explained</a>.</p>
 
   <h3>Meet the major mailbox providers' requirements</h3>
   <p>Google and Yahoo both tightened their sender requirements. According to Google's guidance, bulk senders (about 5,000 or more messages a day to Gmail accounts) need SPF, DKIM and a DMARC record, plus a one-click unsubscribe in marketing mail, with opt-outs honoured within two days. Their advice is to keep your spam complaint rate below 0.1% and never let it reach 0.3%.</p>
@@ -480,7 +480,7 @@ article .quick-answer p{font-size:15px;margin:0;color:var(--blue-d);line-height:
 
   <div class="related">
     <p><strong>Related reading</strong></p>
-    <p><a href="/blog/email-qa-checklist.html">The Email QA Checklist for Agencies and Freelancers</a> · <a href="/blog/5-email-mistakes-even-experienced-marketers-miss.html">5 Email Mistakes Even Experienced Marketers Miss</a> · <a href="/blog/client-signoff-email-campaigns.html">How to Get Client Sign-Off on Email Campaigns</a></p>
+    <p><a href="/blog/email-qa-checklist.html">The Email QA Checklist for Agencies and Freelancers</a> · <a href="/blog/5-email-mistakes-even-experienced-marketers-miss.html">5 Email Mistakes Even Experienced Marketers Miss</a> · <a href="/blog/client-signoff-email-campaigns.html">How to Get Client Sign-Off on Email Campaigns</a> · <a href="/blog/spf-dkim-dmarc-spamhaus-explainer.html">SPF, DKIM, DMARC and Spamhaus Explained</a></p>
   </div>
 </article>
 
