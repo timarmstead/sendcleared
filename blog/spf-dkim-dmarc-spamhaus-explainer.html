@@ -91,6 +91,62 @@
         "@type": "Answer",
         "text": "No. Authentication is set up in DNS and your ESP, and reputation builds over time. A pre-send check catches content mistakes and can show the SPF, DKIM and DMARC results recorded on a test email, but it can't change your records or repair a reputation problem."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are my emails going to spam when the content looks fine?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Content is only one factor. Missing or misaligned SPF, DKIM or DMARC, a poor sender reputation from complaints or bounces, a blocklisting, or low engagement can all send good emails to spam. Check authentication and blocklists first, then complaint and bounce rates, then the content."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I check SPF, DKIM and DMARC for a client's domain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Look up the domain's DNS records with a free checker such as MXToolbox. Then send a test to a mailbox you can inspect and check the headers for SPF, DKIM and DMARC \"pass\". Confirm there's only one SPF record, your ESP's DKIM records are published, and a DMARC record exists."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What order should I set up email authentication in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Set up SPF and DKIM through your ESP first and check both pass. Then add DMARC at p=none, with reports going to a monitored address. Review the reports to find every legitimate sender, then move to quarantine and reject once you're confident nothing legitimate will be blocked."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can an email pass SPF and DKIM and still fail DMARC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. DMARC also requires alignment: the domain that passed SPF or DKIM must match the domain in the visible From address. If your ESP sends from its own domain, both checks can pass while DMARC fails. Authenticating your own domain in the ESP fixes this."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I know if my domain or IP is on a Spamhaus blocklist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Search for the sending domain and IP on Spamhaus's own lookup page. A listing shows which list you're on and usually why, and bounce messages can name the list too. If you're listed, find and fix the cause before you request removal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who should set up SPF, DKIM and DMARC for a client?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Whoever controls the client's DNS makes the changes, usually their IT team or web host, with your agency supplying the exact records from the ESP. Ask who controls DNS during client onboarding, since authentication fixes often stall waiting for access."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I check before sending an email from a new client domain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Confirm one SPF record, DKIM published for your ESP, a DMARC record in place, and the domain and IP clear of blocklists. Then check the content: merge tags, links, unsubscribe link and address, alt text and spam-trigger language. SendCleared covers the content checks and shows authentication results, but doesn't set up DNS or check blocklists."
+      }
     }
   ]
 }
@@ -468,6 +524,34 @@ article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fo
   <div class="faq-item">
     <p>Can a pre-send tool fix authentication problems?</p>
     <p>No. Authentication is set up in DNS and your ESP, and reputation builds over time. A pre-send check catches content mistakes and can show the SPF, DKIM and DMARC results recorded on a test email, but it can't change your records or repair a reputation problem.</p>
+  </div>
+  <div class="faq-item">
+    <p>Why are my emails going to spam when the content looks fine?</p>
+    <p>Content is only one factor. Missing or misaligned SPF, DKIM or DMARC, a poor sender reputation from complaints or bounces, a blocklisting, or low engagement can all send good emails to spam. Check authentication and blocklists first, then complaint and bounce rates, then the content.</p>
+  </div>
+  <div class="faq-item">
+    <p>How do I check SPF, DKIM and DMARC for a client's domain?</p>
+    <p>Look up the domain's DNS records with a free checker such as <a href="https://mxtoolbox.com/" rel="noopener" target="_blank">MXToolbox</a>. Then send a test to a mailbox you can inspect and check the headers for SPF, DKIM and DMARC "pass". Confirm there's only one SPF record, your ESP's DKIM records are published, and a DMARC record exists.</p>
+  </div>
+  <div class="faq-item">
+    <p>What order should I set up email authentication in?</p>
+    <p>Set up SPF and DKIM through your ESP first and check both pass. Then add DMARC at p=none, with reports going to a monitored address. Review the reports to find every legitimate sender, then move to quarantine and reject once you're confident nothing legitimate will be blocked.</p>
+  </div>
+  <div class="faq-item">
+    <p>Can an email pass SPF and DKIM and still fail DMARC?</p>
+    <p>Yes. DMARC also requires alignment: the domain that passed SPF or DKIM must match the domain in the visible From address. If your ESP sends from its own domain, both checks can pass while DMARC fails. Authenticating your own domain in the ESP fixes this.</p>
+  </div>
+  <div class="faq-item">
+    <p>How do I know if my domain or IP is on a Spamhaus blocklist?</p>
+    <p>Search for the sending domain and IP on <a href="https://check.spamhaus.org/" rel="noopener" target="_blank">Spamhaus's own lookup page</a>. A listing shows which list you're on and usually why, and bounce messages can name the list too. If you're listed, find and fix the cause before you request removal.</p>
+  </div>
+  <div class="faq-item">
+    <p>Who should set up SPF, DKIM and DMARC for a client?</p>
+    <p>Whoever controls the client's DNS makes the changes, usually their IT team or web host, with your agency supplying the exact records from the ESP. Ask who controls DNS during client onboarding, since authentication fixes often stall waiting for access.</p>
+  </div>
+  <div class="faq-item">
+    <p>What should I check before sending an email from a new client domain?</p>
+    <p>Confirm one SPF record, DKIM published for your ESP, a DMARC record in place, and the domain and IP clear of blocklists. Then check the content: merge tags, links, unsubscribe link and address, alt text and spam-trigger language. SendCleared covers the content checks and shows authentication results, but doesn't set up DNS or check blocklists.</p>
   </div>
 
   <div class="cta-box">
