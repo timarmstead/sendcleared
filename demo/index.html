@@ -361,20 +361,29 @@ article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fo
           </div>
           <div class="pd-card">
             <div class="sec-top w"><b>Deliverability</b><span>88/100</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>SPF check passed.</span></div>
             <div class="row"><span class="tag2 t-warn">&#9888; WARNING</span><span>No List-Unsubscribe header detected on this test send. Some ESPs only add it on live sends, so check before a bulk send.</span></div>
             <div class="row"><span class="tag2 t-info">i INFO</span><span>DKIM is signed by the ESP's shared domain, not your own. Branded DKIM helps deliverability.</span></div>
+            <div class="row"><span class="tag2 t-info">i INFO</span><span>DMARC result wasn't reported for this test send.</span></div>
           </div>
           <div class="pd-card">
             <div class="sec-top w"><b>Rendering readiness</b><span>88/100</span></div>
             <div class="row"><span class="tag2 t-warn">&#9888; WARNING</span><span>Preview text is empty. Subscribers will see the start of the email body in the inbox instead.</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>Plain text version is present.</span></div>
+            <div class="row"><span class="tag2 t-info">i INFO</span><span>No repeated content blocks detected.</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>MSO conditional comments detected: Outlook rendering support is in place.</span></div>
           </div>
           <div class="pd-card">
             <div class="sec-top"><b>Accessibility</b><span>100/100</span></div>
-            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>All accessibility checks passed.</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>All 7 content images have alt text.</span></div>
           </div>
           <div class="pd-card">
             <div class="sec-top"><b>Spam signals</b><span>100/100</span></div>
-            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>All spam-signal checks passed.</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>Unsubscribe link found.</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>Physical address found in email: CAN-SPAM/GDPR footer requirement met.</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>Subject line has no obvious spam patterns (capitals, punctuation, fake prefixes).</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>No common spam-trigger phrases found in the subject line or body copy.</span></div>
+            <div class="row"><span class="tag2 t-info">i INFO</span><span>Image-heavy email (96 words, 9 images): make sure the key message still works with images blocked.</span></div>
           </div>
         </div>
 
