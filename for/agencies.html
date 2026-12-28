@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Email QA and Client Approval for Agencies | SendCleared</title>
+<meta name="description" content="Check every client email before it goes out and get a recorded approval from one link. Built for agencies and freelancers, and works with any ESP.">
+<link rel="canonical" href="https://www.sendcleared.com/for/agencies.html">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Email QA and Client Approval for Agencies | SendCleared">
+<meta property="og:description" content="Check every client email before it goes out and get a recorded approval from one link. Built for agencies and freelancers, and works with any ESP.">
+<meta property="og:url" content="https://www.sendcleared.com/for/agencies.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Email QA and Client Approval for Agencies | SendCleared",
+  "description": "Check every client email before it goes out and get a recorded approval from one link. Built for agencies and freelancers, and works with any ESP.",
+  "url": "https://www.sendcleared.com/for/agencies.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does my client need an account to approve an email?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. They open the approval link, review the email, enter their name and approve it or request changes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which email platforms does SendCleared work with?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Any platform that can send a test email. We have step-by-step guides for Klaviyo and Braze, and a hub of all the platforms."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is recorded when a client approves?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The approval is recorded with the approver's name and a timestamp. Requests for changes come through the same link."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can the approval page carry our agency's branding?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, on the Agency and Studio plans. You set your agency logo and name once for the account. The Free and Freelancer plans keep SendCleared branding."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can my team use one account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Agency and Studio plans include team seats, so colleagues can work on the same clients. Check the pricing section for the current seat and client limits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does SendCleared replace our internal QA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It gives you a consistent automated check on a real test send, and a recorded client approval. Your own review still matters. See our guide to a professional email QA and approval process."
+      }
+    }
+  ]
+}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --orange:   #f26600;
+  --orange-d: #d45500;
+  --blue:     #134e8e;
+  --blue-d:   #0d3a6b;
+  --white:    #ffffff;
+  --blue-tint:#e8f0f8;
+  --muted:    #5a5a56;
+  --bg:       #f7f7f5;
+}
+body{
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: #1a1a1a;
+  line-height: 1.5;
+}
+a{color:var(--orange);text-decoration:none}
+a:hover{color:var(--orange-d)}
+
+nav{background:var(--orange);padding:0 2rem;position:sticky;top:0;z-index:100}
+.nav-inner{max-width:1180px;margin:0 auto;height:72px;display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,0.85);font-size:14px;font-weight:500}
+.nav-links a:hover{color:var(--white)}
+.nav-cta{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.btn{display:inline-flex;align-items:center;padding:9px 18px;border-radius:8px;font-size:14px;font-weight:600;font-family:inherit;cursor:pointer;border:none}
+.btn-outline{background:transparent;border:1.5px solid rgba(255,255,255,0.5);color:var(--white)}
+.btn-outline:hover{border-color:var(--white);background:rgba(255,255,255,0.1)}
+.btn-primary{background:var(--white);color:var(--orange)}
+.btn-primary:hover{background:rgba(255,255,255,0.9)}
+
+.nav-toggle{display:none;background:transparent;border:none;cursor:pointer;padding:6px;flex-shrink:0}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--white);border-radius:2px;margin:5px 0;transition:transform .2s,opacity .2s}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle.open span:nth-child(2){opacity:0}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{display:none;flex-direction:column;background:var(--orange-d);padding:.5rem 1.25rem 1.25rem}
+.mobile-menu.open{display:flex}
+.mobile-menu a{color:rgba(255,255,255,0.9);text-decoration:none;font-size:15px;font-weight:500;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,0.12)}
+.mobile-menu a:last-of-type{border-bottom:none}
+.mobile-menu .btn{margin-top:.75rem;width:100%}
+
+@media (max-width:700px){
+  nav{padding:0 1.25rem}
+  .nav-links{display:none}
+  .nav-cta{display:none}
+  .nav-toggle{display:block}
+}
+
+article{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
+.byline{font-size:13px;color:var(--muted);margin-bottom:1.75rem}
+article h1{font-size:clamp(1.75rem,4vw,2.4rem);font-weight:800;color:var(--blue);letter-spacing:-0.02em;line-height:1.25;margin-bottom:.75rem}
+.hero-image{background:linear-gradient(135deg,var(--blue) 0%,var(--blue-d) 100%);border-radius:14px;height:260px;display:flex;align-items:center;justify-content:center;margin-bottom:2rem;overflow:hidden}
+article p{font-size:15px;color:#2a2a2a;line-height:1.75;margin-bottom:1.25rem}
+article h2{font-size:1.35rem;font-weight:800;color:var(--blue);letter-spacing:-0.01em;margin:2.25rem 0 1rem}
+article strong{color:#1a1a1a;font-weight:700}
+blockquote{border-left:3px solid var(--orange);background:var(--blue-tint);border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:15px;font-style:italic;color:var(--blue-d);line-height:1.6}
+blockquote p{color:var(--blue-d);margin-bottom:.9rem;font-size:15px}
+blockquote p:last-child{margin-bottom:0}
+
+.bullet-list{list-style:none;margin:1rem 0 1.75rem}
+.bullet-list li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid rgba(0,0,0,0.06);font-size:15px;color:#2a2a2a;line-height:1.6}
+.bullet-list li:last-child{border-bottom:none}
+.bullet-list li::before{content:'';flex-shrink:0;width:7px;height:7px;border-radius:50%;background:var(--orange);margin-top:8px}
+
+.step-list{list-style:none;margin:1.25rem 0 1.75rem;counter-reset:step}
+.step-list li{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid rgba(0,0,0,0.07)}
+.step-list li:last-child{border-bottom:none}
+.step-num{counter-increment:step;flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--orange);color:var(--white);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.step-num::before{content:counter(step)}
+.step-text{font-size:15px;color:#2a2a2a;line-height:1.6}
+
+.faq-item{margin-bottom:1.5rem}
+.faq-item p:first-child{font-weight:700;color:#1a1a1a;margin-bottom:.35rem}
+
+.related{background:var(--blue-tint);border-radius:10px;padding:1.25rem 1.5rem;margin:2.25rem 0;font-size:14px;color:var(--blue-d)}
+.related p{color:var(--blue-d);margin-bottom:.4rem;font-size:14px}
+.related p:last-child{margin-bottom:0}
+.related a{color:var(--blue-d);text-decoration:underline}
+.related a:hover{color:var(--orange-d)}
+
+.cta-box{background:var(--blue);border-radius:14px;padding:2rem;text-align:center;margin-top:2.5rem}
+.cta-box p{color:rgba(255,255,255,0.75);font-size:14px;margin-bottom:1.1rem}
+.cta-box .btn-cta{background:var(--orange);color:var(--white);padding:12px 24px;border-radius:10px;font-size:15px;font-weight:700;display:inline-block}
+.cta-box .btn-cta:hover{background:var(--orange-d);color:var(--white)}
+.cta-note{font-size:12px;color:rgba(255,255,255,0.5);margin-top:10px}
+
+footer{background:#12172a;padding:3rem 2rem}
+.footer-inner{max-width:1180px;margin:0 auto;display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.footer-links{display:flex;gap:1.5rem;list-style:none;flex-wrap:wrap}
+.footer-links a{color:rgba(255,255,255,0.6);font-size:13px}
+.footer-links a:hover{color:var(--white)}
+.footer-copy{font-size:12px;color:rgba(255,255,255,0.35)}
+
+@media (max-width:700px){
+  footer{padding:2rem 1.25rem}
+  .footer-inner{flex-direction:column;align-items:flex-start}
+  .footer-inner > div:last-child{align-items:flex-start !important;width:100%}
+  .footer-links{justify-content:flex-start !important;gap:1rem 1.5rem}
+}
+.parts{list-style:none;margin:1.25rem 0 1.75rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;counter-reset:part}
+.parts li{counter-increment:part;background:#fff;border:1px solid rgba(0,0,0,.09);border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.55;color:#2a2a2a}
+.parts li::before{content:counter(part);display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--blue);color:#fff;font-size:12px;font-weight:700;margin-right:8px;vertical-align:1px}
+.parts li strong{display:block;color:var(--blue);margin-bottom:2px}
+.parts li:last-child{grid-column:1 / -1}
+figure.visual{margin:1.75rem 0 2rem}
+figure.visual img{width:100%;height:auto;display:block;border-radius:14px}
+figure.visual figcaption{font-size:13px;color:var(--muted);margin-top:.6rem;text-align:center}
+.hero-image{background:none;height:auto;display:block;margin-bottom:2rem}
+.hero-image img{width:100%;height:auto;display:block;border-radius:14px}
+@media (max-width:700px){.parts{grid-template-columns:minmax(0,1fr)}.parts li:last-child{grid-column:auto}}
+.checklist{list-style:none;margin:.5rem 0 1.5rem}
+.checklist li{position:relative;padding:.35rem 0 .35rem 1.9rem;font-size:15px;line-height:1.55;color:#2a2a2a}
+.checklist li::before{content:"";position:absolute;left:0;top:.5rem;width:16px;height:16px;border:1.5px solid var(--blue);border-radius:4px;background:#fff}
+.cl-group{background:#fff;border:1px solid rgba(0,0,0,.09);border-radius:12px;padding:1rem 1.4rem .6rem;margin:1.1rem 0}
+.cl-group h3{margin:.2rem 0 .3rem}
+.quick-answer{background:var(--blue-tint);border-left:3px solid var(--orange);border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.5rem 0 2rem}
+.quick-answer + .quick-answer{margin-top:-1rem}
+article .quick-answer h2{font-size:1.05rem;margin:0 0 .4rem;color:var(--blue)}
+article .quick-answer p{font-size:15px;margin:0;color:var(--blue-d);line-height:1.65}
+.quick-answer ul{list-style:disc;margin:.2rem 0 .9rem 1.2rem}
+article .quick-answer li{font-size:15px;line-height:1.65;color:var(--blue-d);margin-bottom:.35rem}
+article .quick-answer p + p{margin-top:0}
+article pre{background:#12172a;color:#e8f0f8;border-radius:10px;padding:1rem 1.25rem;margin:.25rem 0 1.25rem;overflow-x:auto;font-size:13.5px;line-height:1.6}
+article pre code{background:none;color:inherit;padding:0;font-size:inherit}
+article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;background:rgba(19,78,142,.08);color:var(--blue-d);padding:.1em .35em;border-radius:5px}
+.fit-table{width:100%;border-collapse:collapse;margin:1.25rem 0 1.5rem;font-size:14px;background:#fff;border:1px solid rgba(0,0,0,.09);border-radius:12px;overflow:hidden}
+.fit-table th,.fit-table td{padding:.7rem .9rem;text-align:left;vertical-align:top;border-bottom:1px solid rgba(0,0,0,.07);line-height:1.5}
+.fit-table th{background:var(--blue-tint);color:var(--blue-d);font-weight:700}
+.fit-table tr:last-child td{border-bottom:none}
+@media (max-width:700px){.fit-table{font-size:13px}.fit-table th,.fit-table td{padding:.55rem .6rem}}
+article h3{font-size:1.1rem;font-weight:800;color:var(--blue);margin:1.75rem 0 .6rem}
+.table-wrap{overflow-x:auto;margin:1.25rem 0 .5rem}
+.table-wrap .fit-table{margin:0;min-width:480px}
+.fit-table td:first-child{font-weight:700;color:#1a1a1a}
+.tip{font-size:14px;color:var(--muted)}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin:1.1rem 0 2rem}
+.btn-row a{display:inline-block;padding:12px 22px;border-radius:10px;font-size:15px;font-weight:700}
+.btn-row .b1{background:var(--orange);color:#fff}.btn-row .b1:hover{background:var(--orange-d);color:#fff}
+.btn-row .b2{background:#fff;color:var(--blue);border:1.5px solid var(--blue)}.btn-row .b2:hover{color:var(--orange-d);border-color:var(--orange-d)}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DM2FNKGX61"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DM2FNKGX61');
+</script>
+<script src="/js/ga-events.js" defer></script>
+<script src="/js/klaviyo.js" defer></script>
+<style id="footer-cols-css">
+.footer-cols{display:flex;gap:3.5rem;justify-content:flex-end;align-items:flex-start}
+.footer-col{list-style:none;display:flex;flex-direction:column;gap:.65rem;margin:0;padding:0}
+.footer-col a{color:rgba(255,255,255,0.6);font-size:13px}
+.footer-col a:hover{color:#fff}
+.footer-col .footer-col-label a{color:rgba(255,255,255,0.9);font-weight:600}
+@media (max-width:700px){.footer-cols{justify-content:flex-start;flex-wrap:wrap;gap:1.5rem 2.5rem}}
+</style>
+</head>
+<body>
+
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">
+      <img src="/sendcleared-logo.png" alt="SendCleared" style="height:41px;width:auto;display:block">
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#how-it-works">How it works</a></li>
+      <li><a href="/#features">Features</a></li>
+      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/compare/">Compare</a></li>
+      <li><a href="/help/">Help</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="https://app.sendcleared.com/login" class="btn btn-outline">Log in</a>
+      <a href="https://app.sendcleared.com/signup" class="btn btn-primary">Start free</a>
+    </div>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMobileMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="/#how-it-works" onclick="closeMobileMenu()">How it works</a>
+    <a href="/#features" onclick="closeMobileMenu()">Features</a>
+    <a href="/#pricing" onclick="closeMobileMenu()">Pricing</a>
+    <a href="/#faq" onclick="closeMobileMenu()">FAQ</a>
+    <a href="/blog/" onclick="closeMobileMenu()">Blog</a>
+    <a href="/compare/" onclick="closeMobileMenu()">Compare</a>
+    <a href="/help/" onclick="closeMobileMenu()">Help</a>
+    <a href="https://app.sendcleared.com/login" class="btn btn-outline" onclick="closeMobileMenu()" style="margin-top:1rem">Log in</a>
+    <a href="https://app.sendcleared.com/signup" class="btn btn-primary" onclick="closeMobileMenu()">Start free</a>
+  </div>
+</nav>
+
+<article>
+  <h1>Email QA and Client Approval Built for Agencies</h1>
+
+  <div class="quick-answer">
+    <h2>The short answer</h2>
+    <p>SendCleared lets an agency check every client email before it goes out and get a recorded approval from one link. Each client gets a permanent test address. You send your normal test from any ESP, SendCleared builds a QA report, and you share one approval link. The client approves or requests changes without an account, and the decision is recorded with their name and a timestamp.</p>
+  </div>
+
+  <div class="btn-row">
+    <a class="b1" href="/demo/">Try the live demo (no signup)</a>
+    <a class="b2" href="https://app.sendcleared.com/signup">Start free</a>
+  </div>
+
+  <h2>What goes wrong without a process</h2>
+  <ul class="bullet-list">
+    <li><span><strong>Feedback arrives everywhere.</strong> Email replies, Slack messages and tickets, and nobody is sure which version was last confirmed.</span></li>
+    <li><span><strong>"Looks good" isn't a record.</strong> If something goes wrong later, you can't easily show who approved what, or when.</span></li>
+    <li><span><strong>Mistakes reach the client first.</strong> A broken link or an unresolved merge tag found by the client is a trust problem, not a routine fix.</span></li>
+  </ul>
+  <p>We cover the full workflow in <a href="/blog/email-agency-qa-approval-process.html">How to Run a Professional Email QA and Approval Process as an Agency</a>. SendCleared handles the two stages that usually go wrong: the automated check on a test send, and the client approval.</p>
+
+  <h2>How it works for an agency</h2>
+  <ul class="step-list">
+    <li><span class="step-num"></span><span class="step-text"><strong>Add the client.</strong> SendCleared gives each client a unique inbox address. Add it to your ESP's test recipients once.</span></li>
+    <li><span class="step-num"></span><span class="step-text"><strong>Send your normal test.</strong> Send a test from your ESP to that address. The report builds from the real send, so it sees the same headers, links and formatting a live send would.</span></li>
+    <li><span class="step-num"></span><span class="step-text"><strong>Fix what's flagged.</strong> The report scores the email out of 100 across content and copy, links and tracking, accessibility, spam signals, deliverability and rendering readiness. Fix issues in your ESP and resend to see the new score.</span></li>
+    <li><span class="step-num"></span><span class="step-text"><strong>Share one approval link.</strong> Your client opens it without logging in, enters their name, and clicks Approve to send or Request changes.</span></li>
+  </ul>
+  <p>The quickest way to see it is the <a href="/demo/">live demo</a>. It runs the whole flow on a sample email, with no signup.</p>
+
+  <h2>Built for working across clients</h2>
+  <ul class="bullet-list">
+    <li><span><strong>One address per client.</strong> It never changes, so your ESP test list is set up once and every test lands in the right client's history.</span></li>
+    <li><span><strong>Any ESP.</strong> If your platform can send a test email, it works. See the guides for <a href="/works-with/klaviyo.html">Klaviyo</a> and <a href="/works-with/braze.html">Braze</a>, or the <a href="/works-with/">full hub</a>.</span></li>
+    <li><span><strong>The same report every time.</strong> A structured, repeatable check, whoever is on shift, so quality doesn't depend on who built the email.</span></li>
+    <li><span><strong>A recorded decision.</strong> Approval and change requests are tied to a name and a time, in one place instead of scattered across threads.</span></li>
+  </ul>
+
+  <h2>Your team and your brand</h2>
+  <p>The Agency and Studio plans are designed for teams. They include team seats, so colleagues can work on the same clients, and white-label approval pages: your agency logo and name instead of SendCleared branding, set once for the account.</p>
+  <div class="table-wrap">
+  <table class="fit-table">
+    <thead><tr><th>Plan</th><th>Clients</th><th>Team seats</th><th>Your logo and name</th></tr></thead>
+    <tbody>
+      <tr><td>Agency</td><td>20</td><td>5</td><td>Yes</td></tr>
+      <tr><td>Studio</td><td>Up to 50</td><td>10</td><td>Yes</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="tip">See the <a href="/#pricing">pricing section</a> for current prices and everything each plan includes. Freelancers can start on the free plan, which includes 3 approval links a month.</p>
+
+  <h2>What SendCleared doesn't do</h2>
+  <p>SendCleared doesn't show inbox rendering previews across many email clients. Its approval page shows desktop and mobile widths. It also doesn't set up your DNS, monitor sender reputation or test inbox placement. For those, use a rendering tool, your ESP's reporting and Google Postmaster Tools alongside it.</p>
+
+  <h2>Common questions</h2>
+  <div class="faq-item">
+    <p>Does my client need an account to approve an email?</p>
+    <p>No. They open the approval link, review the email, enter their name and approve it or request changes.</p>
+  </div>
+  <div class="faq-item">
+    <p>Which email platforms does SendCleared work with?</p>
+    <p>Any platform that can send a test email. We have step-by-step guides for <a href="/works-with/klaviyo.html">Klaviyo</a> and <a href="/works-with/braze.html">Braze</a>, and a hub of <a href="/works-with/">all the platforms</a>.</p>
+  </div>
+  <div class="faq-item">
+    <p>What is recorded when a client approves?</p>
+    <p>The approval is recorded with the approver's name and a timestamp. Requests for changes come through the same link.</p>
+  </div>
+  <div class="faq-item">
+    <p>Can the approval page carry our agency's branding?</p>
+    <p>Yes, on the Agency and Studio plans. You set your agency logo and name once for the account. The Free and Freelancer plans keep SendCleared branding.</p>
+  </div>
+  <div class="faq-item">
+    <p>Can my team use one account?</p>
+    <p>Yes. The Agency and Studio plans include team seats, so colleagues can work on the same clients. Check the pricing section for the current seat and client limits.</p>
+  </div>
+  <div class="faq-item">
+    <p>Does SendCleared replace our internal QA?</p>
+    <p>No. It gives you a consistent automated check on a real test send, and a recorded client approval. Your own review still matters. See our guide to a <a href="/blog/email-agency-qa-approval-process.html">professional email QA and approval process</a>.</p>
+  </div>
+
+  <div class="cta-box">
+    <p>Add a client, send a test from your ESP and see the QA report in minutes.</p>
+    <a href="https://app.sendcleared.com/signup" class="btn-cta">Start free →</a>
+    <p class="cta-note">3 approval links a month, no credit card required</p>
+  </div>
+
+  <div class="related">
+    <p><strong>Related reading</strong></p>
+    <p><a href="/demo/">Live demo</a> · <a href="/blog/email-agency-qa-approval-process.html">How to Run a Professional Email QA and Approval Process as an Agency</a> · <a href="/blog/client-signoff-email-campaigns.html">How to Get Client Sign-Off on Email Campaigns</a> · <a href="/blog/email-approval-audit-trail.html">The Email Approval Audit Trail</a> · <a href="/works-with/klaviyo.html">How to Get Client Approval on Klaviyo Emails</a></p>
+  </div>
+</article>
+
+<footer>
+  <div class="footer-inner">
+    <div style="display:flex;flex-direction:column;gap:1rem;flex:1">
+      <a href="/" class="footer-logo">
+        <img src="/sendcleared-logo.png" alt="SendCleared" style="height:31px;width:auto;display:block">
+      </a>
+      <p style="font-size:12px;font-weight:500;color:rgba(255,255,255,0.7);margin:0 0 2px">Engaging Enterprises Ltd</p>
+      <p style="font-size:11px;color:rgba(255,255,255,0.4);line-height:1.7;margin:0">
+        Monomark House, 27 Old Gloucester Street<br>
+        London, England, WC1N 3AX<br>
+        Company No: 14111995
+      </p>
+    </div>
+    <div style="display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:1rem">
+      <div class="footer-cols">
+        <ul class="footer-col">
+          <li><a href="/#how-it-works">How it works</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/for/agencies.html">For agencies</a></li>
+          <li><a href="/demo/">Live demo</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/compare/">Compare</a></li>
+        </ul>
+        <ul class="footer-col">
+          <li class="footer-col-label"><a href="/works-with/">Works with</a></li>
+          <li><a href="/works-with/klaviyo.html">Works with Klaviyo</a></li>
+          <li><a href="/works-with/braze.html">Works with Braze</a></li>
+        </ul>
+        <ul class="footer-col">
+          <li><a href="/help/">Help</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/privacy.html">Privacy policy</a></li>
+          <li><a href="/terms.html">Terms</a></li>
+        </ul>
+      </div>
+      <span class="footer-copy">© 2026 SendCleared.com · All rights reserved</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMobileMenu() {
+  document.getElementById('nav-toggle').classList.toggle('open');
+  document.getElementById('mobile-menu').classList.toggle('open');
+  const isOpen = document.getElementById('mobile-menu').classList.contains('open');
+  document.getElementById('nav-toggle').setAttribute('aria-expanded', isOpen);
+}
+function closeMobileMenu() {
+  document.getElementById('nav-toggle').classList.remove('open');
+  document.getElementById('mobile-menu').classList.remove('open');
+  document.getElementById('nav-toggle').setAttribute('aria-expanded', 'false');
+}
+</script>
+
+</body>
+</html>

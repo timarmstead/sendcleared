@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Demo: Email QA Report and Client Approval | SendCleared</title>
+<meta name="description" content="Try SendCleared with no signup. See the QA report on a sample email, generate an approval link, then approve it as the client would.">
+<link rel="canonical" href="https://www.sendcleared.com/demo/">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Live Demo: Email QA Report and Client Approval | SendCleared">
+<meta property="og:description" content="Try SendCleared with no signup. See the QA report on a sample email, generate an approval link, then approve it as the client would.">
+<meta property="og:url" content="https://www.sendcleared.com/demo/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Live Demo: Email QA Report and Client Approval | SendCleared",
+  "description": "Try SendCleared with no signup. See the QA report on a sample email, generate an approval link, then approve it as the client would.",
+  "url": "https://www.sendcleared.com/demo/"
+}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --orange:   #f26600;
+  --orange-d: #d45500;
+  --blue:     #134e8e;
+  --blue-d:   #0d3a6b;
+  --white:    #ffffff;
+  --blue-tint:#e8f0f8;
+  --muted:    #5a5a56;
+  --bg:       #f7f7f5;
+}
+body{
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: #1a1a1a;
+  line-height: 1.5;
+}
+a{color:var(--orange);text-decoration:none}
+a:hover{color:var(--orange-d)}
+
+nav{background:var(--orange);padding:0 2rem;position:sticky;top:0;z-index:100}
+.nav-inner{max-width:1180px;margin:0 auto;height:72px;display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,0.85);font-size:14px;font-weight:500}
+.nav-links a:hover{color:var(--white)}
+.nav-cta{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.btn{display:inline-flex;align-items:center;padding:9px 18px;border-radius:8px;font-size:14px;font-weight:600;font-family:inherit;cursor:pointer;border:none}
+.btn-outline{background:transparent;border:1.5px solid rgba(255,255,255,0.5);color:var(--white)}
+.btn-outline:hover{border-color:var(--white);background:rgba(255,255,255,0.1)}
+.btn-primary{background:var(--white);color:var(--orange)}
+.btn-primary:hover{background:rgba(255,255,255,0.9)}
+
+.nav-toggle{display:none;background:transparent;border:none;cursor:pointer;padding:6px;flex-shrink:0}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--white);border-radius:2px;margin:5px 0;transition:transform .2s,opacity .2s}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle.open span:nth-child(2){opacity:0}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{display:none;flex-direction:column;background:var(--orange-d);padding:.5rem 1.25rem 1.25rem}
+.mobile-menu.open{display:flex}
+.mobile-menu a{color:rgba(255,255,255,0.9);text-decoration:none;font-size:15px;font-weight:500;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,0.12)}
+.mobile-menu a:last-of-type{border-bottom:none}
+.mobile-menu .btn{margin-top:.75rem;width:100%}
+
+@media (max-width:700px){
+  nav{padding:0 1.25rem}
+  .nav-links{display:none}
+  .nav-cta{display:none}
+  .nav-toggle{display:block}
+}
+
+article{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
+.byline{font-size:13px;color:var(--muted);margin-bottom:1.75rem}
+article h1{font-size:clamp(1.75rem,4vw,2.4rem);font-weight:800;color:var(--blue);letter-spacing:-0.02em;line-height:1.25;margin-bottom:.75rem}
+.hero-image{background:linear-gradient(135deg,var(--blue) 0%,var(--blue-d) 100%);border-radius:14px;height:260px;display:flex;align-items:center;justify-content:center;margin-bottom:2rem;overflow:hidden}
+article p{font-size:15px;color:#2a2a2a;line-height:1.75;margin-bottom:1.25rem}
+article h2{font-size:1.35rem;font-weight:800;color:var(--blue);letter-spacing:-0.01em;margin:2.25rem 0 1rem}
+article strong{color:#1a1a1a;font-weight:700}
+blockquote{border-left:3px solid var(--orange);background:var(--blue-tint);border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.75rem 0;font-size:15px;font-style:italic;color:var(--blue-d);line-height:1.6}
+blockquote p{color:var(--blue-d);margin-bottom:.9rem;font-size:15px}
+blockquote p:last-child{margin-bottom:0}
+
+.bullet-list{list-style:none;margin:1rem 0 1.75rem}
+.bullet-list li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid rgba(0,0,0,0.06);font-size:15px;color:#2a2a2a;line-height:1.6}
+.bullet-list li:last-child{border-bottom:none}
+.bullet-list li::before{content:'';flex-shrink:0;width:7px;height:7px;border-radius:50%;background:var(--orange);margin-top:8px}
+
+.step-list{list-style:none;margin:1.25rem 0 1.75rem;counter-reset:step}
+.step-list li{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid rgba(0,0,0,0.07)}
+.step-list li:last-child{border-bottom:none}
+.step-num{counter-increment:step;flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--orange);color:var(--white);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.step-num::before{content:counter(step)}
+.step-text{font-size:15px;color:#2a2a2a;line-height:1.6}
+
+.faq-item{margin-bottom:1.5rem}
+.faq-item p:first-child{font-weight:700;color:#1a1a1a;margin-bottom:.35rem}
+
+.related{background:var(--blue-tint);border-radius:10px;padding:1.25rem 1.5rem;margin:2.25rem 0;font-size:14px;color:var(--blue-d)}
+.related p{color:var(--blue-d);margin-bottom:.4rem;font-size:14px}
+.related p:last-child{margin-bottom:0}
+.related a{color:var(--blue-d);text-decoration:underline}
+.related a:hover{color:var(--orange-d)}
+
+.cta-box{background:var(--blue);border-radius:14px;padding:2rem;text-align:center;margin-top:2.5rem}
+.cta-box p{color:rgba(255,255,255,0.75);font-size:14px;margin-bottom:1.1rem}
+.cta-box .btn-cta{background:var(--orange);color:var(--white);padding:12px 24px;border-radius:10px;font-size:15px;font-weight:700;display:inline-block}
+.cta-box .btn-cta:hover{background:var(--orange-d);color:var(--white)}
+.cta-note{font-size:12px;color:rgba(255,255,255,0.5);margin-top:10px}
+
+footer{background:#12172a;padding:3rem 2rem}
+.footer-inner{max-width:1180px;margin:0 auto;display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.footer-links{display:flex;gap:1.5rem;list-style:none;flex-wrap:wrap}
+.footer-links a{color:rgba(255,255,255,0.6);font-size:13px}
+.footer-links a:hover{color:var(--white)}
+.footer-copy{font-size:12px;color:rgba(255,255,255,0.35)}
+
+@media (max-width:700px){
+  footer{padding:2rem 1.25rem}
+  .footer-inner{flex-direction:column;align-items:flex-start}
+  .footer-inner > div:last-child{align-items:flex-start !important;width:100%}
+  .footer-links{justify-content:flex-start !important;gap:1rem 1.5rem}
+}
+.parts{list-style:none;margin:1.25rem 0 1.75rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;counter-reset:part}
+.parts li{counter-increment:part;background:#fff;border:1px solid rgba(0,0,0,.09);border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.55;color:#2a2a2a}
+.parts li::before{content:counter(part);display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--blue);color:#fff;font-size:12px;font-weight:700;margin-right:8px;vertical-align:1px}
+.parts li strong{display:block;color:var(--blue);margin-bottom:2px}
+.parts li:last-child{grid-column:1 / -1}
+figure.visual{margin:1.75rem 0 2rem}
+figure.visual img{width:100%;height:auto;display:block;border-radius:14px}
+figure.visual figcaption{font-size:13px;color:var(--muted);margin-top:.6rem;text-align:center}
+.hero-image{background:none;height:auto;display:block;margin-bottom:2rem}
+.hero-image img{width:100%;height:auto;display:block;border-radius:14px}
+@media (max-width:700px){.parts{grid-template-columns:minmax(0,1fr)}.parts li:last-child{grid-column:auto}}
+.checklist{list-style:none;margin:.5rem 0 1.5rem}
+.checklist li{position:relative;padding:.35rem 0 .35rem 1.9rem;font-size:15px;line-height:1.55;color:#2a2a2a}
+.checklist li::before{content:"";position:absolute;left:0;top:.5rem;width:16px;height:16px;border:1.5px solid var(--blue);border-radius:4px;background:#fff}
+.cl-group{background:#fff;border:1px solid rgba(0,0,0,.09);border-radius:12px;padding:1rem 1.4rem .6rem;margin:1.1rem 0}
+.cl-group h3{margin:.2rem 0 .3rem}
+.quick-answer{background:var(--blue-tint);border-left:3px solid var(--orange);border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.5rem 0 2rem}
+.quick-answer + .quick-answer{margin-top:-1rem}
+article .quick-answer h2{font-size:1.05rem;margin:0 0 .4rem;color:var(--blue)}
+article .quick-answer p{font-size:15px;margin:0;color:var(--blue-d);line-height:1.65}
+.quick-answer ul{list-style:disc;margin:.2rem 0 .9rem 1.2rem}
+article .quick-answer li{font-size:15px;line-height:1.65;color:var(--blue-d);margin-bottom:.35rem}
+article .quick-answer p + p{margin-top:0}
+article pre{background:#12172a;color:#e8f0f8;border-radius:10px;padding:1rem 1.25rem;margin:.25rem 0 1.25rem;overflow-x:auto;font-size:13.5px;line-height:1.6}
+article pre code{background:none;color:inherit;padding:0;font-size:inherit}
+article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;background:rgba(19,78,142,.08);color:var(--blue-d);padding:.1em .35em;border-radius:5px}
+.fit-table{width:100%;border-collapse:collapse;margin:1.25rem 0 1.5rem;font-size:14px;background:#fff;border:1px solid rgba(0,0,0,.09);border-radius:12px;overflow:hidden}
+.fit-table th,.fit-table td{padding:.7rem .9rem;text-align:left;vertical-align:top;border-bottom:1px solid rgba(0,0,0,.07);line-height:1.5}
+.fit-table th{background:var(--blue-tint);color:var(--blue-d);font-weight:700}
+.fit-table tr:last-child td{border-bottom:none}
+@media (max-width:700px){.fit-table{font-size:13px}.fit-table th,.fit-table td{padding:.55rem .6rem}}
+
+.demo{max-width:1000px;margin:0 auto;padding:2.5rem 1.25rem 3.5rem}
+.demo h1{font-size:clamp(1.75rem,4vw,2.4rem);font-weight:800;color:var(--blue);letter-spacing:-0.02em;line-height:1.25;margin-bottom:.6rem}
+.demo .lede{font-size:16px;color:#2a2a2a;line-height:1.65;max-width:680px;margin-bottom:.6rem}
+.demo .sample-note{font-size:13px;color:var(--muted);margin-bottom:1.5rem}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:1.25rem 0 1.1rem}
+.tab{font-family:inherit;font-size:14px;font-weight:700;padding:10px 18px;border-radius:999px;border:1.5px solid rgba(0,0,0,.14);background:#fff;color:#2a2a2a;cursor:pointer}
+.tab .tn{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--blue);color:#fff;font-size:12px;margin-right:7px}
+.tab[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.tab[aria-selected="true"] .tn{background:#fff;color:var(--blue)}
+.step-help{font-size:14px;color:var(--muted);margin-bottom:1rem}
+.step-help strong{color:#1a1a1a}
+.panel[hidden]{display:none}
+.frame{background:#f5f5f2;border:1px solid rgba(0,0,0,.1);border-radius:16px;padding:1.4rem}
+.pd-label{font-size:11px;font-weight:700;letter-spacing:.08em;color:#6a6a66;text-transform:uppercase}
+.pd-subject{font-size:1.5rem;font-weight:800;color:var(--blue);margin:.2rem 0 .35rem;line-height:1.25}
+.pd-meta{font-size:13px;color:#4a4a46;line-height:1.7}
+.pd-card{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:14px;padding:1.2rem 1.3rem;margin-bottom:14px}
+.pd-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:18px;align-items:start}
+.pd-score{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.pd-ready{font-size:11px;font-weight:800;letter-spacing:.08em;color:#a8651a;margin-bottom:.3rem}
+.pd-score h2{font-size:1.25rem;font-weight:800;color:#1a1a1a;margin:0 0 .3rem;line-height:1.3}
+.pd-score p{font-size:14px;color:#4a4a46;margin:0}
+.ring{width:84px;height:84px;border-radius:50%;border:5px solid #3f8a1f;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0;background:#fff}
+.ring b{font-size:28px;line-height:1;color:#1a1a1a}.ring span{font-size:11px;color:#8a8a86}
+.ring.sm{width:62px;height:62px;border-width:4px}.ring.sm b{font-size:21px}
+.legend{font-size:13px;font-weight:700;line-height:1.9}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
+.bar{position:relative;height:8px;border-radius:99px;margin:1.1rem 0 .3rem;background:linear-gradient(90deg,#d63a3a 0 60%,#b06a1c 60% 82%,#3f8a1f 82% 100%)}
+.bar .mk{position:absolute;left:96%;top:-5px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid #1a1a1a;transform:translateX(-50%)}
+.bar-lab{display:flex;justify-content:space-between;font-size:12px;color:#8a8a86}
+.pd-h{font-size:1.05rem;font-weight:800;color:#1a1a1a;margin:0 0 .6rem}
+.pd-sum{border-left:3px solid #3f8a1f;background:#fff;border-radius:0 10px 10px 0;padding:1rem 1.2rem;font-size:14px;line-height:1.7;color:#2a2a2a;margin-bottom:14px}
+.sec-top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid #3f8a1f;padding-bottom:.55rem;margin-bottom:.4rem}
+.sec-top.w{border-color:#b06a1c}
+.sec-top b{font-size:1rem;color:#1a1a1a}.sec-top span{font-size:13px;color:#8a8a86}
+.row{display:flex;gap:10px;align-items:flex-start;padding:.6rem 0;border-bottom:1px solid rgba(0,0,0,.07);font-size:14px;line-height:1.5;color:#2a2a2a}
+.row:last-child{border-bottom:none}
+.tag2{flex-shrink:0;font-size:11px;font-weight:800;padding:3px 8px;border-radius:5px;margin-top:1px}
+.t-pass{background:#e4f1d9;color:#2c5d12}.t-warn{background:#fbebd2;color:#7d4a0c}.t-info{background:#e6edf6;color:#134e8e}
+.mini{display:flex;justify-content:space-between;font-size:14px;color:#2a2a2a;margin-top:.7rem}
+.mini-bar{height:6px;border-radius:99px;background:#e6e6e2;margin-top:.3rem;overflow:hidden}
+.mini-bar i{display:block;height:100%;background:#3f8a1f;border-radius:99px}
+.addr{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid rgba(0,0,0,.12);border-radius:10px;padding:.7rem .8rem;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;color:#d4500f;word-break:break-all}
+.gen{background:var(--blue);border-radius:14px;padding:1.3rem}
+.gen h3{color:#fff;font-size:1.05rem;margin:0 0 .35rem}
+.gen p{color:rgba(255,255,255,.72);font-size:13.5px;margin:0 0 1rem;line-height:1.5}
+.btn-go{width:100%;font-family:inherit;font-size:15px;font-weight:800;padding:13px;border-radius:10px;border:3px solid #fff;background:#10d982;color:#06311f;cursor:pointer}
+.btn-go:hover{background:#2be694}
+.hint{display:inline-block;font-size:12px;font-weight:700;color:var(--orange-d);margin-top:.6rem}
+.hint.light{color:#ffd6bd}
+@media (max-width:820px){.pd-grid{grid-template-columns:minmax(0,1fr)}}
+.client{max-width:640px;margin:0 auto}
+.c-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:1rem}
+.c-logo{display:flex;align-items:center;gap:9px;font-weight:800;color:#1a1a1a;font-size:14px}
+.c-logo i{width:30px;height:30px;border-radius:8px;border:1.5px dashed rgba(0,0,0,.3);display:inline-block}
+.c-prep{font-size:12px;color:#6a6a66;text-align:right;line-height:1.4}
+.c-top{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.seg{display:flex;gap:8px;margin:.2rem 0 .8rem}
+.seg button{font-family:inherit;font-size:13px;font-weight:600;padding:7px 16px;border-radius:999px;border:1px solid rgba(0,0,0,.14);background:#eceae4;color:#4a4a46;cursor:pointer}
+.seg button.on{background:#12172a;border-color:#12172a;color:#fff}
+.mail{background:#e9ece6;border:1px solid rgba(0,0,0,.14);border-radius:10px;padding:10px;max-height:500px;overflow:hidden;position:relative}
+.mail img{display:block;width:100%;height:auto;border-radius:4px;background:#fff}
+.mail::after{content:"";position:absolute;left:0;right:0;bottom:0;height:44px;background:linear-gradient(transparent,#e9ece6)}
+.mail.mob{max-width:300px;margin:0 auto;border-radius:26px;border:3px solid #333;max-height:470px}
+.act{background:var(--blue);border-radius:14px;padding:1.3rem;margin-top:14px}
+.act h3{color:#fff;font-size:1.05rem;margin:0 0 .7rem}
+.act label{display:block;color:rgba(255,255,255,.8);font-size:12px;font-weight:700;margin-bottom:5px}
+.act input[type=text],.act textarea{width:100%;font-family:inherit;font-size:15px;padding:13px 14px;border-radius:10px;border:2px solid transparent;background:#fff;color:#1a1a1a}
+.act textarea{min-height:90px;resize:vertical}
+.act input.err{border-color:#ff8a8a}
+.act-btns{display:flex;gap:10px;margin-top:10px}
+.act-btns button{flex:1;font-family:inherit;font-size:15px;font-weight:800;padding:13px;border-radius:10px;border:none;cursor:pointer}
+.b-ok{background:#7ad6a4;color:#0b3a22}.b-ok:hover{background:#94e3b8}
+.b-ch{background:#8aa4c4;color:#0f2c52}.b-ch:hover{background:#a1b8d4}
+.err-msg{color:#ffc9c9;font-size:13px;margin-top:8px;min-height:1.2em}
+.done{border-radius:14px;padding:1.6rem;text-align:center;margin-top:14px}
+.done.ok{background:#e4f1d9;border:1px solid #3f8a1f;color:#1f4a0c}
+.done.ch{background:#fbebd2;border:1px solid #b06a1c;color:#5c3308}
+.done h3{font-size:1.15rem;margin:.5rem 0 .25rem}
+.done p{font-size:14px;margin:0}
+.done .tick{width:44px;height:44px;border-radius:50%;background:#3f8a1f;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:22px}
+.record{background:#fff;border:1px solid rgba(0,0,0,.1);border-radius:12px;padding:1rem 1.2rem;margin-top:14px;font-size:14px}
+.record h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6a6a66;margin:0 0 .5rem}
+.record .rr{display:flex;justify-content:space-between;gap:12px;padding:.35rem 0;border-bottom:1px solid rgba(0,0,0,.07)}
+.record .rr:last-child{border-bottom:none}.record .rr span{color:#6a6a66}.record .rr b{text-align:right}
+.after{background:var(--blue);border-radius:14px;padding:1.6rem;text-align:center;margin-top:1.6rem}
+.after p{color:rgba(255,255,255,.85);font-size:15px;margin:0 0 1rem}
+.after .btn-cta{background:var(--orange);color:#fff;padding:12px 24px;border-radius:10px;font-size:15px;font-weight:700;display:inline-block}
+.after .btn-cta:hover{background:var(--orange-d);color:#fff}
+.after small{display:block;color:rgba(255,255,255,.55);font-size:12px;margin-top:10px}
+.reset{font-family:inherit;background:none;border:none;color:var(--blue);font-size:13px;font-weight:700;text-decoration:underline;cursor:pointer;margin-top:.9rem}
+.wl-note{font-size:12.5px;color:#6a6a66;text-align:center;margin-top:.9rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DM2FNKGX61"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DM2FNKGX61');
+</script>
+<script src="/js/ga-events.js" defer></script>
+<script src="/js/klaviyo.js" defer></script>
+<style id="footer-cols-css">
+.footer-cols{display:flex;gap:3.5rem;justify-content:flex-end;align-items:flex-start}
+.footer-col{list-style:none;display:flex;flex-direction:column;gap:.65rem;margin:0;padding:0}
+.footer-col a{color:rgba(255,255,255,0.6);font-size:13px}
+.footer-col a:hover{color:#fff}
+.footer-col .footer-col-label a{color:rgba(255,255,255,0.9);font-weight:600}
+@media (max-width:700px){.footer-cols{justify-content:flex-start;flex-wrap:wrap;gap:1.5rem 2.5rem}}
+</style>
+</head>
+<body>
+
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">
+      <img src="/sendcleared-logo.png" alt="SendCleared" style="height:41px;width:auto;display:block">
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#how-it-works">How it works</a></li>
+      <li><a href="/#features">Features</a></li>
+      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/compare/">Compare</a></li>
+      <li><a href="/help/">Help</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="https://app.sendcleared.com/login" class="btn btn-outline">Log in</a>
+      <a href="https://app.sendcleared.com/signup" class="btn btn-primary">Start free</a>
+    </div>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMobileMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="/#how-it-works" onclick="closeMobileMenu()">How it works</a>
+    <a href="/#features" onclick="closeMobileMenu()">Features</a>
+    <a href="/#pricing" onclick="closeMobileMenu()">Pricing</a>
+    <a href="/#faq" onclick="closeMobileMenu()">FAQ</a>
+    <a href="/blog/" onclick="closeMobileMenu()">Blog</a>
+    <a href="/compare/" onclick="closeMobileMenu()">Compare</a>
+    <a href="/help/" onclick="closeMobileMenu()">Help</a>
+    <a href="https://app.sendcleared.com/login" class="btn btn-outline" onclick="closeMobileMenu()" style="margin-top:1rem">Log in</a>
+    <a href="https://app.sendcleared.com/signup" class="btn btn-primary" onclick="closeMobileMenu()">Start free</a>
+  </div>
+</nav>
+
+<main class="demo">
+  <h1>Try SendCleared Without Signing Up</h1>
+  <p class="lede">This is the real flow on a sample email. First you see the QA report an agency gets after sending a test. Then you approve it as the client would, and see the record it leaves behind.</p>
+  <p class="sample-note">Sample data for a made-up brand, Bright Spark Energy. Nothing is sent, saved or tracked about you.</p>
+
+  <noscript><p class="step-help"><strong>This demo needs JavaScript.</strong> You can also <a href="https://app.sendcleared.com/signup">start free</a> and try it on your own email.</p></noscript>
+
+  <div class="tabs" role="tablist" aria-label="Demo steps">
+    <button class="tab" role="tab" id="tab-report" aria-controls="panel-report" aria-selected="true" type="button"><span class="tn">1</span>The QA report (you)</button>
+    <button class="tab" role="tab" id="tab-client" aria-controls="panel-client" aria-selected="false" type="button"><span class="tn">2</span>The approval page (your client)</button>
+  </div>
+
+  <section class="panel" id="panel-report" role="tabpanel" aria-labelledby="tab-report">
+    <p class="step-help"><strong>Step 1.</strong> You send a test from your email platform to your client's SendCleared address. This report appears within a minute or so. When you're happy with it, click <strong>Generate approval link</strong>.</p>
+    <div class="frame">
+      <div class="pd-label">Subject line</div>
+      <div class="pd-subject">"Bright Spark Preview"</div>
+      <div class="pd-meta">From Bright Spark Energy &lt;hello@brightspark.example&gt; &middot; 19/12/2026, 11:09<br>Reply-to: Not set<br>Preview text: Not detected</div>
+
+      <div class="pd-card" style="margin-top:16px">
+        <div class="pd-score">
+          <div style="flex:1;min-width:240px">
+            <div class="pd-ready">ALMOST READY</div>
+            <h2>2 quick wins left to polish before sending</h2>
+            <p>Review the details below before sending for client approval.</p>
+            <div class="bar" aria-hidden="true"><span class="mk"></span></div>
+            <div class="bar-lab"><span>Needs work</span><span>Almost ready</span><span>Send-ready</span></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:18px">
+            <div class="ring" aria-label="Score 96 out of 100"><b>96</b><span>/100</span></div>
+            <div class="legend"><div><i style="background:#d63a3a"></i>0 critical</div><div><i style="background:#b06a1c"></i>2 warnings</div><div><i style="background:#3f8a1f"></i>14 passed</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pd-grid">
+        <div>
+          <h3 class="pd-h">Summary</h3>
+          <div class="pd-sum">This email is largely ready to send, with clean merge tags, live links, image alt text, and Outlook support all confirmed. There are two warnings worth fixing before a live send: the preview text field is empty, and the List-Unsubscribe header was not detected on this test send, both of which Gmail and Yahoo flag for bulk senders. A handful of minor info-level notes cover DKIM alignment, DMARC reporting, and the image-to-text ratio, none of which block sending but are worth tidying over time.</div>
+
+          <div class="pd-card">
+            <div class="sec-top"><b>Content &amp; copy</b><span>100/100</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>No unresolved merge tags detected.</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>No duplicated consecutive words detected.</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>Spelling and grammar proofread: no errors found.</span></div>
+          </div>
+          <div class="pd-card">
+            <div class="sec-top"><b>Links &amp; tracking</b><span>100/100</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>ESP link tracking confirmed. UTM parameters are tracked via redirect chain.</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>7 links found.</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>6 links checked live: no broken pages, placeholders or homepage redirects found.</span></div>
+          </div>
+          <div class="pd-card">
+            <div class="sec-top w"><b>Deliverability</b><span>88/100</span></div>
+            <div class="row"><span class="tag2 t-warn">&#9888; WARNING</span><span>No List-Unsubscribe header detected on this test send. Some ESPs only add it on live sends, so check before a bulk send.</span></div>
+            <div class="row"><span class="tag2 t-info">i INFO</span><span>DKIM is signed by the ESP's shared domain, not your own. Branded DKIM helps deliverability.</span></div>
+          </div>
+          <div class="pd-card">
+            <div class="sec-top w"><b>Rendering readiness</b><span>88/100</span></div>
+            <div class="row"><span class="tag2 t-warn">&#9888; WARNING</span><span>Preview text is empty. Subscribers will see the start of the email body in the inbox instead.</span></div>
+          </div>
+          <div class="pd-card">
+            <div class="sec-top"><b>Accessibility</b><span>100/100</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>All accessibility checks passed.</span></div>
+          </div>
+          <div class="pd-card">
+            <div class="sec-top"><b>Spam signals</b><span>100/100</span></div>
+            <div class="row"><span class="tag2 t-pass">&#10003; PASS</span><span>All spam-signal checks passed.</span></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="pd-card">
+            <h3 class="pd-h">Category breakdown</h3>
+            <div class="mini"><span>Content &amp; copy</span><span>100/100</span></div><div class="mini-bar"><i style="width:100%"></i></div>
+            <div class="mini"><span>Links &amp; tracking</span><span>100/100</span></div><div class="mini-bar"><i style="width:100%"></i></div>
+            <div class="mini"><span>Accessibility</span><span>100/100</span></div><div class="mini-bar"><i style="width:100%"></i></div>
+            <div class="mini"><span>Spam signals</span><span>100/100</span></div><div class="mini-bar"><i style="width:100%"></i></div>
+            <div class="mini"><span>Deliverability</span><span>88/100</span></div><div class="mini-bar"><i style="width:88%"></i></div>
+            <div class="mini"><span>Rendering readiness</span><span>88/100</span></div><div class="mini-bar"><i style="width:88%"></i></div>
+          </div>
+          <div class="pd-card">
+            <h3 class="pd-h">Made changes?</h3>
+            <p style="font-size:13.5px;color:#4a4a46;margin:0 0 .8rem;line-height:1.5">Fix the issues in your ESP, then resend a test email to this same address to see your updated score.</p>
+            <div class="addr">your-client-code@check.sendcleared.com</div>
+          </div>
+          <div class="gen">
+            <h3>Ready to send for client approval?</h3>
+            <p>Generates a passwordless magic link. The client approves in one click.</p>
+            <button class="btn-go" id="gen-btn" type="button">Generate approval link &rarr;</button>
+            <span class="hint light">Try it: this takes you to what your client sees.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-client" role="tabpanel" aria-labelledby="tab-client" hidden>
+    <p class="step-help" id="client-help"><strong>Step 2.</strong> Your client opens the link. No account, no login. They see the email, enter their name and approve it or request changes. Try both.</p>
+    <div class="frame">
+      <div class="client">
+        <div class="c-head">
+          <div class="c-logo"><i aria-hidden="true"></i>Your agency</div>
+          <div class="c-prep">Prepared for<br><b style="color:#1a1a1a">Bright Spark Energy</b></div>
+        </div>
+        <div class="pd-card">
+          <div class="c-top">
+            <div><div class="pd-label">Subject line</div><div class="pd-subject" style="font-size:1.3rem">"Bright Spark Preview"</div><div class="pd-meta">Preview text: Not detected</div></div>
+            <div class="ring sm" aria-label="Score 96 out of 100"><b>96</b><span>/100</span></div>
+          </div>
+        </div>
+        <div class="pd-card">
+          <h3 class="pd-h">Email preview</h3>
+          <div class="seg" role="group" aria-label="Preview size"><button type="button" class="on" id="seg-d">Desktop</button><button type="button" id="seg-m">Mobile</button></div>
+          <div class="mail" id="mail"><img src="/images/demo/bright-spark-email.webp" alt="Sample Bright Spark Energy welcome email with a dark green header, a row of houses at night and the heading Welcome to Bright Spark Energy" width="1080" height="907"></div>
+        </div>
+
+        <div class="act" id="act">
+          <h3>Review and approve this email</h3>
+          <label for="nm">Your name</label>
+          <input type="text" id="nm" placeholder="e.g. Sarah Johnson" autocomplete="off" maxlength="60">
+          <div class="act-btns">
+            <button type="button" class="b-ok" id="btn-ok">&#10003; Approve to send</button>
+            <button type="button" class="b-ch" id="btn-ch">&#8617; Request changes</button>
+          </div>
+          <div class="err-msg" id="err" role="alert"></div>
+        </div>
+
+        <div class="act" id="chbox" hidden>
+          <h3>What needs changing?</h3>
+          <textarea id="chtext" placeholder="e.g. Please add preview text and check the discount wording."></textarea>
+          <div class="act-btns"><button type="button" class="b-ch" id="ch-send">Send feedback</button><button type="button" class="b-ok" id="ch-cancel" style="background:#d9e3ef">Cancel</button></div>
+        </div>
+
+        <div id="result" hidden></div>
+        <p class="wl-note">On the Agency and Studio plans this page carries your own agency logo and name.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="after" id="after" hidden>
+    <p>That's the whole flow. Your client never needed an account, and you now have a named, timestamped decision.</p>
+    <a class="btn-cta" id="cta-final" href="https://app.sendcleared.com/signup?utm_source=demo&amp;utm_medium=site&amp;utm_campaign=demo-complete">Start free and try it on your own email &rarr;</a>
+    <small>3 approval links a month, no credit card required</small>
+    <button class="reset" id="reset" type="button">Reset the demo</button>
+  </div>
+</main>
+<script>
+(function(){
+  function ev(n,p){try{if(typeof gtag==='function')gtag('event',n,p||{});}catch(e){}}
+  var $=function(i){return document.getElementById(i)};
+  var tabR=$('tab-report'),tabC=$('tab-client'),pR=$('panel-report'),pC=$('panel-client');
+  function show(which,scroll){
+    var c=which==='client';
+    tabR.setAttribute('aria-selected',!c);tabC.setAttribute('aria-selected',c);
+    pR.hidden=c;pC.hidden=!c;
+    if(scroll){var t=document.querySelector('.tabs');if(t&&t.scrollIntoView)t.scrollIntoView({behavior:'smooth',block:'start'});}
+  }
+  tabR.onclick=function(){show('report');};
+  tabC.onclick=function(){show('client');ev('demo_view_client_page');};
+  ev('demo_view');
+  $('gen-btn').onclick=function(){ev('demo_generate_link');show('client',true);};
+  var mail=$('mail');
+  $('seg-d').onclick=function(){mail.classList.remove('mob');$('seg-d').classList.add('on');$('seg-m').classList.remove('on');};
+  $('seg-m').onclick=function(){mail.classList.add('mob');$('seg-m').classList.add('on');$('seg-d').classList.remove('on');};
+  function stamp(){
+    var d=new Date();
+    var o={day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',timeZoneName:'short'};
+    try{return d.toLocaleString('en-GB',o).replace(',',' at');}catch(e){return d.toString();}
+  }
+  function esc(t){return String(t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function finish(kind,name,note){
+    $('act').hidden=true;$('chbox').hidden=true;
+    var ok=kind==='ok',r=$('result');
+    var who=name?esc(name):'The approver';
+    var when=stamp();
+    r.innerHTML=
+      '<div class="done '+(ok?'ok':'ch')+'">'+
+        (ok?'<span class="tick">&#10003;</span><h3>Email approved</h3><p>Approved by <strong>'+who+'</strong> &middot; '+when+'</p>'
+           :'<h3>Changes requested</h3><p>Feedback sent by <strong>'+who+'</strong> &middot; '+when+'</p>')+
+      '</div>'+
+      '<div class="record"><h4>What your agency sees recorded</h4>'+
+        '<div class="rr"><span>Campaign</span><b>Bright Spark Preview</b></div>'+
+        '<div class="rr"><span>Decision</span><b>'+(ok?'Approved to send':'Changes requested')+'</b></div>'+
+        '<div class="rr"><span>'+(ok?'Approved by':'Requested by')+'</span><b>'+who+'</b></div>'+
+        '<div class="rr"><span>Date and time</span><b>'+when+'</b></div>'+
+        (!ok&&note?'<div class="rr"><span>Feedback</span><b>'+esc(note)+'</b></div>':'')+
+      '</div>';
+    r.hidden=false;$('after').hidden=false;
+    $('client-help').innerHTML='<strong>Done.</strong> This is the decision, recorded the moment your client clicks.';
+    if(r.scrollIntoView)r.scrollIntoView({behavior:'smooth',block:'center'});
+  }
+  $('btn-ok').onclick=function(){
+    var n=$('nm').value.trim();
+    if(!n){$('nm').classList.add('err');$('err').textContent='Please enter your name to approve.';$('nm').focus();return;}
+    $('nm').classList.remove('err');$('err').textContent='';
+    ev('demo_approve');finish('ok',n);
+  };
+  $('nm').oninput=function(){$('nm').classList.remove('err');$('err').textContent='';};
+  $('btn-ch').onclick=function(){$('chbox').hidden=false;$('chtext').focus();};
+  $('ch-cancel').onclick=function(){$('chbox').hidden=true;};
+  $('ch-send').onclick=function(){
+    var n=$('nm').value.trim(),t=$('chtext').value.trim();
+    ev('demo_request_changes');finish('ch',n,t);
+  };
+  $('cta-final').onclick=function(){ev('demo_cta_click');};
+  $('reset').onclick=function(){
+    $('result').hidden=true;$('result').innerHTML='';$('after').hidden=true;
+    $('act').hidden=false;$('chbox').hidden=true;$('nm').value='';$('chtext').value='';$('err').textContent='';
+    $('client-help').innerHTML='<strong>Step 2.</strong> Your client opens the link. No account, no login. They see the email, enter their name and approve it or request changes. Try both.';
+    show('report',true);
+  };
+})();
+</script>
+
+<footer>
+  <div class="footer-inner">
+    <div style="display:flex;flex-direction:column;gap:1rem;flex:1">
+      <a href="/" class="footer-logo">
+        <img src="/sendcleared-logo.png" alt="SendCleared" style="height:31px;width:auto;display:block">
+      </a>
+      <p style="font-size:12px;font-weight:500;color:rgba(255,255,255,0.7);margin:0 0 2px">Engaging Enterprises Ltd</p>
+      <p style="font-size:11px;color:rgba(255,255,255,0.4);line-height:1.7;margin:0">
+        Monomark House, 27 Old Gloucester Street<br>
+        London, England, WC1N 3AX<br>
+        Company No: 14111995
+      </p>
+    </div>
+    <div style="display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:1rem">
+      <div class="footer-cols">
+        <ul class="footer-col">
+          <li><a href="/#how-it-works">How it works</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/for/agencies.html">For agencies</a></li>
+          <li><a href="/demo/">Live demo</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/compare/">Compare</a></li>
+        </ul>
+        <ul class="footer-col">
+          <li class="footer-col-label"><a href="/works-with/">Works with</a></li>
+          <li><a href="/works-with/klaviyo.html">Works with Klaviyo</a></li>
+          <li><a href="/works-with/braze.html">Works with Braze</a></li>
+        </ul>
+        <ul class="footer-col">
+          <li><a href="/help/">Help</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/privacy.html">Privacy policy</a></li>
+          <li><a href="/terms.html">Terms</a></li>
+        </ul>
+      </div>
+      <span class="footer-copy">© 2026 SendCleared.com · All rights reserved</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMobileMenu() {
+  document.getElementById('nav-toggle').classList.toggle('open');
+  document.getElementById('mobile-menu').classList.toggle('open');
+  const isOpen = document.getElementById('mobile-menu').classList.contains('open');
+  document.getElementById('nav-toggle').setAttribute('aria-expanded', isOpen);
+}
+function closeMobileMenu() {
+  document.getElementById('nav-toggle').classList.remove('open');
+  document.getElementById('mobile-menu').classList.remove('open');
+  document.getElementById('nav-toggle').setAttribute('aria-expanded', 'false');
+}
+</script>
+
+</body>
+</html>
