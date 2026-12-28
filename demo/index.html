@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Live Demo: Email QA Report and Client Approval | SendCleared</title>
-<meta name="description" content="Try SendCleared with no signup. See the QA report on a sample email, generate an approval link, then approve it as the client would.">
+<meta name="description" content="See SendCleared in action with no signup. Follow a sample email from QA report to approval link, then approve it as the client would.">
 <link rel="canonical" href="https://www.sendcleared.com/demo/">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Live Demo: Email QA Report and Client Approval | SendCleared">
-<meta property="og:description" content="Try SendCleared with no signup. See the QA report on a sample email, generate an approval link, then approve it as the client would.">
+<meta property="og:description" content="See SendCleared in action with no signup. Follow a sample email from QA report to approval link, then approve it as the client would.">
 <meta property="og:url" content="https://www.sendcleared.com/demo/">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
@@ -18,7 +18,7 @@
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Live Demo: Email QA Report and Client Approval | SendCleared",
-  "description": "Try SendCleared with no signup. See the QA report on a sample email, generate an approval link, then approve it as the client would.",
+  "description": "See SendCleared in action with no signup. Follow a sample email from QA report to approval link, then approve it as the client would.",
   "url": "https://www.sendcleared.com/demo/"
 }
 </script>
@@ -308,7 +308,7 @@ article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fo
 </nav>
 
 <main class="demo">
-  <h1>Try SendCleared Without Signing Up</h1>
+  <h1>See SendCleared in Action, No Signup Needed</h1>
   <p class="lede">This is the real flow on a sample email. First you see the QA report an agency gets after sending a test. Then you approve it as the client would, and see the record it leaves behind.</p>
   <p class="sample-note">Sample data for a made-up brand, Bright Spark Energy. Nothing is sent, saved or tracked about you.</p>
 
@@ -406,7 +406,7 @@ article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fo
             <h3>Ready to send for client approval?</h3>
             <p>Generates a passwordless magic link. The client approves in one click.</p>
             <button class="btn-go" id="gen-btn" type="button">Generate approval link &rarr;</button>
-            <span class="hint light">Try it: this takes you to what your client sees.</span>
+            <span class="hint light">Click to see what your client sees next.</span>
           </div>
         </div>
       </div>
@@ -414,7 +414,7 @@ article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fo
   </section>
 
   <section class="panel" id="panel-client" role="tabpanel" aria-labelledby="tab-client" hidden>
-    <p class="step-help" id="client-help"><strong>Step 2.</strong> Your client opens the link. No account, no login. They see the email, enter their name and approve it or request changes. Try both.</p>
+    <p class="step-help" id="client-help"><strong>Step 2.</strong> Your client opens the link. No account, no login. They see the email, enter their name and approve it or request changes. Click through both.</p>
     <div class="frame">
       <div class="client">
         <div class="c-head">
@@ -525,7 +525,7 @@ article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fo
   $('reset').onclick=function(){
     $('result').hidden=true;$('result').innerHTML='';$('after').hidden=true;
     $('act').hidden=false;$('chbox').hidden=true;$('nm').value='';$('chtext').value='';$('err').textContent='';
-    $('client-help').innerHTML='<strong>Step 2.</strong> Your client opens the link. No account, no login. They see the email, enter their name and approve it or request changes. Try both.';
+    $('client-help').innerHTML='<strong>Step 2.</strong> Your client opens the link. No account, no login. They see the email, enter their name and approve it or request changes. Click through both.';
     show('report',true);
   };
 })();
