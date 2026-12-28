@@ -767,6 +767,48 @@ footer {
 .footer-col .footer-col-label a{color:rgba(255,255,255,0.9);font-weight:600}
 @media (max-width:700px){.footer-cols{justify-content:flex-start;flex-wrap:wrap;gap:1.5rem 2.5rem}}
 </style>
+<style id="dark-theme">
+:root{--bg0:#0b1020;--bg1:#0f1527;--card:#151c33;--line:rgba(255,255,255,.1)}
+nav{background:var(--bg0)!important;border-bottom:1px solid var(--line)!important}
+.dk{background:var(--bg0)!important;color:#fff;border-color:var(--line)!important}
+.hero.dk{background:radial-gradient(ellipse 70% 60% at 50% 0%,rgba(242,102,0,.18),transparent 70%),var(--bg0)!important}
+.hero.dk::before{display:none}
+.hero.dk h1{color:#fff}
+.hero.dk .hero-sub,.hero.dk .hero-note{color:rgba(255,255,255,.7)}
+.hero.dk .hero-note strong{color:#fff}
+.hero.dk .hero-badge{background:rgba(242,102,0,.12);border-color:rgba(242,102,0,.35);color:#ffb27a}
+.hero.dk .btn:not(.btn-primary){color:#fff!important;border-color:rgba(255,255,255,.3)!important}
+.dk .section-label{color:#ffb27a}.dk .section-title{color:#fff}.dk .section-sub{color:rgba(255,255,255,.7)}
+.section-navy.dk{background:var(--bg1)!important}
+.section-blue.dk{background:var(--bg1)!important}
+.dk .feature-card{background:var(--card);border-color:var(--line)}
+.dk .feature-card h3{color:#fff}.dk .feature-card p{color:rgba(255,255,255,.65)}
+.dk .feature-icon{background:rgba(242,102,0,.15)}
+.dk .feature-card.highlight{background:#1d2744;border-color:rgba(242,102,0,.5)}
+.proof-strip{background:var(--bg1)!important;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.esp-panel-sec{padding:2.5rem 2rem 2rem}
+.esp-panel{max-width:1180px;margin:0 auto;background:var(--bg1);border:1px solid var(--line);border-radius:28px;padding:3.5rem;display:grid;grid-template-columns:1fr 1.25fr;gap:3.5rem;align-items:center}
+.esp-panel h2{font-size:clamp(1.9rem,3.4vw,2.6rem);line-height:1.1;letter-spacing:-0.02em;color:#fff;margin:0 0 1rem}
+.esp-panel h2 em{font-style:normal;color:var(--orange)}
+.esp-panel p{font-size:1.1rem;line-height:1.55;color:rgba(255,255,255,.7);margin:0 0 1.5rem}
+.esp-panel a{color:#fff;font-weight:600;border-bottom:1px solid rgba(255,255,255,.4);text-decoration:none;padding-bottom:2px}
+.esp-panel a:hover{border-color:var(--orange)}
+.esp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.esp-tile{background:#fff;border-radius:16px;height:96px;display:flex;align-items:center;justify-content:center;padding:0 10px}
+.esp-tile img{max-width:100%;height:auto}
+.esp-tm{max-width:1180px;margin:1rem auto 0;text-align:center;font-size:11px;color:rgba(255,255,255,.4)}
+@media(max-width:900px){.esp-panel{grid-template-columns:1fr;padding:2rem 1.5rem;gap:2rem}.esp-tile{height:80px}}
+.dk .feature-card:not(.highlight) .feature-icon svg *{stroke:#ff9a52}
+footer{background:#070b17!important;border-top:1px solid var(--line)}
+.section:not(.dk) .section-title,.faq-q{color:#0f1527!important}
+.btn-blue{background:#26345c!important}.btn-blue:hover{background:#31437a!important}
+.faq-arrow{background:#eceae4!important;color:#0f1527!important}
+.proof-grid{background:transparent!important;gap:0!important;border:1px solid rgba(255,255,255,.14);border-radius:14px!important}
+.proof-grid>div{background:transparent!important;border-right:1px solid rgba(255,255,255,.14)}
+.proof-grid>div:last-child{border-right:none}
+.proof-grid>div p:first-child{color:#ff8a3d!important}
+.mobile-menu{background:var(--bg0)!important;border-bottom:1px solid var(--line)}
+</style>
 </head>
 <body>
 
@@ -807,7 +849,7 @@ footer {
 </nav>
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero dk">
   <div class="hero-inner">
     <div class="hero-badge">
       <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="5" fill="rgba(242,102,0,0.2)"/><path d="M3.5 6l1.5 1.5 3.5-3" stroke="#f26600" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -823,42 +865,31 @@ footer {
   </div>
 </section>
 
-<style id="esp-strip-css">
-.esp-strip{background:#fff;border-top:1px solid rgba(0,0,0,0.06);border-bottom:1px solid rgba(0,0,0,0.06);padding:1.75rem 2rem}
-.esp-strip-inner{max-width:1080px;margin:0 auto;text-align:center}
-.esp-strip-label{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6b6a65;margin:0 0 1.1rem}
-.esp-strip-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1.1rem 1.5rem}
-.esp-strip-list li{display:flex;align-items:center}
-.esp-strip-list img{display:block;opacity:.8;transition:opacity .15s}
-.esp-strip-list a{display:flex;align-items:center}
-.esp-strip-list a:hover img{opacity:1}
-.esp-strip-note{font-size:13px;color:#6b6a65;margin:1.1rem 0 0}
-.esp-strip-note a{color:inherit;text-decoration:underline}
-.esp-strip-tm{font-size:11px;color:#9a9891;margin:.4rem 0 0}
-@media(max-width:600px){.esp-strip{padding:1.5rem 1rem}.esp-strip-list{gap:1rem 1.5rem}}
-</style>
-<!-- ESP STRIP -->
-<section class="esp-strip" aria-label="Compatible email platforms">
-  <div class="esp-strip-inner">
-    <p class="esp-strip-label">Send your test from any ESP</p>
-    <ul class="esp-strip-list">
-      <li><a href="/works-with/klaviyo.html" title="Klaviyo setup guide"><img src="/images/esp/klaviyo.png" alt="Klaviyo" width="91" height="27" loading="lazy" decoding="async"></a></li>
-      <li><a href="/works-with/braze.html" title="Braze setup guide"><img src="/images/esp/braze.png" alt="Braze" width="61" height="29" loading="lazy" decoding="async"></a></li>
-      <li><img src="/images/esp/mailchimp.png" alt="Mailchimp" width="94" height="26" loading="lazy" decoding="async"></li>
-      <li><img src="/images/esp/customerio.png" alt="Customer.io" width="112" height="15" loading="lazy" decoding="async"></li>
-      <li><img src="/images/esp/omnisend.png" alt="Omnisend" width="112" height="15" loading="lazy" decoding="async"></li>
-      <li><img src="/images/esp/brevo.png" alt="Brevo" width="91" height="27" loading="lazy" decoding="async"></li>
-      <li><img src="/images/esp/constantcontact.png" alt="Constant Contact" width="93" height="26" loading="lazy" decoding="async"></li>
-      <li><img src="/images/esp/activecampaign.png" alt="ActiveCampaign" width="82" height="29" loading="lazy" decoding="async"></li>
-      <li><img src="/images/esp/hubspot.png" alt="HubSpot" width="94" height="26" loading="lazy" decoding="async"></li>
-    </ul>
-    <p class="esp-strip-note">If your platform has a &ldquo;send test&rdquo; button, it works. <a href="/works-with/">See setup guides</a></p>
-    <p class="esp-strip-tm">Logos are trademarks of their respective owners and are shown to indicate compatibility only.</p>
+<!-- ESP PANEL (Option A) -->
+<section class="esp-panel-sec dk">
+  <div class="esp-panel">
+    <div class="esp-panel-copy">
+      <h2>Works with <em>every</em> ESP. Nothing to connect.</h2>
+      <p>Hit &ldquo;send test&rdquo; in the platform you already use. No plugin, no API key, no new workflow.</p>
+      <a href="/works-with/">See setup guides &rarr;</a>
+    </div>
+    <div class="esp-grid">
+        <div class="esp-tile"><img src="/images/esp-color/klaviyo.png" alt="Klaviyo" width="113" height="34" loading="lazy" decoding="async"></div>
+        <div class="esp-tile"><img src="/images/esp-color/braze.png" alt="Braze" width="80" height="38" loading="lazy" decoding="async"></div>
+        <div class="esp-tile"><img src="/images/esp-color/mailchimp.png" alt="Mailchimp" width="116" height="33" loading="lazy" decoding="async"></div>
+        <div class="esp-tile"><img src="/images/esp-color/customerio.png" alt="Customer.io" width="123" height="17" loading="lazy" decoding="async"></div>
+        <div class="esp-tile"><img src="/images/esp-color/omnisend.png" alt="Omnisend" width="123" height="16" loading="lazy" decoding="async"></div>
+        <div class="esp-tile"><img src="/images/esp-color/brevo.png" alt="Brevo" width="113" height="34" loading="lazy" decoding="async"></div>
+        <div class="esp-tile"><img src="/images/esp-color/constantcontact.png" alt="Constant Contact" width="115" height="33" loading="lazy" decoding="async"></div>
+        <div class="esp-tile"><img src="/images/esp-color/activecampaign.png" alt="ActiveCampaign" width="103" height="36" loading="lazy" decoding="async"></div>
+        <div class="esp-tile"><img src="/images/esp-color/hubspot.png" alt="HubSpot" width="116" height="33" loading="lazy" decoding="async"></div>
+        </div>
   </div>
+  <p class="esp-tm">Logos are trademarks of their respective owners and are shown to indicate compatibility only.</p>
 </section>
 
 <!-- HOW IT WORKS + SAMPLE REPORT -->
-<section class="section section-navy" id="how-it-works">
+<section class="section section-navy dk" id="how-it-works">
   <div class="section-inner">
     <p class="section-label">How it works</p>
     <h2 class="section-title">From test send to approved — in minutes</h2>
@@ -1055,7 +1086,7 @@ footer {
 
 
 <!-- FEATURES -->
-<section class="section section-alt" id="features">
+<section class="section section-alt dk" id="features">
   <div class="section-inner">
     <p class="section-label">Features</p>
     <h2 class="section-title">Everything before the send button</h2>
@@ -1145,7 +1176,7 @@ footer {
 </div>
 
 <!-- CHECKLIST -->
-<section class="section section-blue">
+<section class="section section-blue dk">
   <div class="section-inner">
     <p class="section-label">The checklist</p>
     <h2 class="section-title">14 checks. Every email. Every time.</h2>
