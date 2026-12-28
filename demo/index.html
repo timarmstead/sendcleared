@@ -268,6 +268,38 @@ article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fo
 .footer-col .footer-col-label a{color:rgba(255,255,255,0.9);font-weight:600}
 @media (max-width:700px){.footer-cols{justify-content:flex-start;flex-wrap:wrap;gap:1.5rem 2.5rem}}
 </style>
+<style>
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.6rem}
+.demo h1{margin-bottom:.5rem}
+.demo .lede{margin-bottom:1.6rem}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:0 0 1.3rem;border-radius:16px;overflow:hidden}
+.tab{display:flex;align-items:center;gap:14px;text-align:left;border-radius:0;padding:16px 22px;font-size:16px;border-width:1.5px}
+.tab:first-child{border-radius:16px 0 0 16px}.tab:last-child{border-radius:0 16px 16px 0;border-left:0}
+.tab .tn{width:32px;height:32px;font-size:15px;margin:0;flex-shrink:0}
+.tab .tt{display:flex;flex-direction:column;line-height:1.25}
+.tab small{font-size:12px;font-weight:600;letter-spacing:.02em;opacity:.75}
+.tab b{font-size:17px}
+.step-row{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:1rem}
+.step-row .step-help{margin:0}
+.next{flex-shrink:0;font-family:inherit;font-size:14px;font-weight:700;padding:10px 18px;border-radius:10px;border:none;background:var(--orange);color:#fff;cursor:pointer}
+.next:hover{background:var(--orange-d)}
+@media(max-width:700px){.tabs{grid-template-columns:1fr}.tab:first-child{border-radius:16px 16px 0 0}.tab:last-child{border-radius:0 0 16px 16px;border-left:1.5px solid rgba(0,0,0,.14);border-top:0}.step-row{flex-direction:column;align-items:flex-start}}
+body{background:#0b1020}
+nav{background:#0b1020!important;border-bottom:1px solid rgba(255,255,255,.1)}
+.demo h1{color:#fff}.demo .lede{color:#b9c0d4}
+.step-help{color:#b9c0d4}.step-help strong{color:#fff}
+.tab{background:#151c33;border-color:rgba(255,255,255,.12);color:#fff}
+.tab[aria-selected="false"] .tn{background:rgba(255,255,255,.14);color:#fff}
+.tab[aria-selected="true"]{background:var(--orange);border-color:var(--orange)}
+.tab[aria-selected="true"] .tn{background:#fff;color:var(--orange)}
+.tab:last-child{border-left:0}
+footer{background:#070b17!important;border-top:1px solid rgba(255,255,255,.1)}
+.demo a:not(.btn-cta){color:#ff8a3d}
+.reset{color:#ff8a3d}
+.after{background:#151c33;border:1px solid rgba(255,255,255,.1)}
+.after p{color:#d5dae8}
+.demo noscript .step-help{color:#b9c0d4}
+</style>
 </head>
 <body>
 
@@ -308,19 +340,19 @@ article code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fo
 </nav>
 
 <main class="demo">
-  <h1>See SendCleared in Action, No Signup Needed</h1>
-  <p class="lede">This is the real flow on a sample email. First you see the QA report an agency gets after sending a test. Then you approve it as the client would, and see the record it leaves behind.</p>
-  <p class="sample-note">Sample data for a made-up brand, Bright Spark Energy. Nothing is sent, saved or tracked about you.</p>
+  <div class="eyebrow">Live demo</div>
+  <h1>See SendCleared in action</h1>
+  <p class="lede">A real QA report and approval page, on a sample email for a made-up brand. No signup, nothing saved or tracked.</p>
 
   <noscript><p class="step-help"><strong>This demo needs JavaScript.</strong> You can also <a href="https://app.sendcleared.com/signup">start free</a> and try it on your own email.</p></noscript>
 
   <div class="tabs" role="tablist" aria-label="Demo steps">
-    <button class="tab" role="tab" id="tab-report" aria-controls="panel-report" aria-selected="true" type="button"><span class="tn">1</span>The QA report (you)</button>
-    <button class="tab" role="tab" id="tab-client" aria-controls="panel-client" aria-selected="false" type="button"><span class="tn">2</span>The approval page (your client)</button>
+    <button class="tab" role="tab" id="tab-report" aria-controls="panel-report" aria-selected="true" type="button"><span class="tn">1</span><span class="tt"><small>What you see</small><b>The QA report</b></span></button>
+    <button class="tab" role="tab" id="tab-client" aria-controls="panel-client" aria-selected="false" type="button"><span class="tn">2</span><span class="tt"><small>What your client sees</small><b>The approval page</b></span></button>
   </div>
 
   <section class="panel" id="panel-report" role="tabpanel" aria-labelledby="tab-report">
-    <p class="step-help"><strong>Step 1.</strong> You send a test from your email platform to your client's SendCleared address. This report appears within a minute or so. When you're happy with it, click <strong>Generate approval link</strong>.</p>
+    <div class="step-row"><p class="step-help"><strong>Step 1.</strong> Send a test from your email platform. This report appears within a minute. Happy with it? Generate the approval link.</p><button class="next" type="button" onclick="document.getElementById('tab-client').click()">Next: what your client sees &rarr;</button></div>
     <div class="frame">
       <div class="pd-label">Subject line</div>
       <div class="pd-subject">"Bright Spark Preview"</div>
